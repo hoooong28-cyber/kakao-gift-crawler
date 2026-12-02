@@ -574,6 +574,13 @@
         "share": 2.3,
         "avg_price": 17905,
         "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 7,
+        "share": 2.0,
+        "avg_price": 17410,
+        "observed_depth": 350
       }
     ],
     "가나디": [
@@ -1149,6 +1156,13 @@
         "count": 39,
         "share": 11.1,
         "avg_price": 18651,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 38,
+        "share": 10.9,
+        "avg_price": 19003,
         "observed_depth": 350
       }
     ],
@@ -2057,6 +2071,13 @@
         "share": 12.3,
         "avg_price": 19153,
         "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 45,
+        "share": 12.9,
+        "avg_price": 19618,
+        "observed_depth": 350
       }
     ],
     "__미분류__": [
@@ -2633,6 +2654,13 @@
         "share": 6.6,
         "avg_price": 19661,
         "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 16,
+        "share": 4.6,
+        "avg_price": 19862,
+        "observed_depth": 350
       }
     ],
     "카카오프렌즈(죠르디)": [
@@ -3135,6 +3163,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 20000,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 0.3,
         "avg_price": 20000,
@@ -3694,560 +3729,12 @@
         "share": 0.9,
         "avg_price": 23967,
         "observed_depth": 350
-      }
-    ],
-    "카카오프렌즈(춘식이)": [
-      {
-        "date": "20260827",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 25200,
-        "observed_depth": 200
       },
       {
-        "date": "20260828",
-        "count": 9,
-        "share": 4.5,
-        "avg_price": 26167,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260831",
-        "count": 10,
-        "share": 5.0,
-        "avg_price": 22820,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260901",
-        "count": 8,
-        "share": 4.0,
-        "avg_price": 20575,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260902",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 21229,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260903",
-        "count": 8,
-        "share": 4.0,
-        "avg_price": 24200,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260904",
-        "count": 5,
-        "share": 2.5,
-        "avg_price": 19760,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260907",
-        "count": 20,
-        "share": 5.0,
-        "avg_price": 21520,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260908",
-        "count": 20,
-        "share": 5.0,
-        "avg_price": 21315,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260909",
-        "count": 15,
-        "share": 3.8,
-        "avg_price": 23227,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260910",
-        "count": 12,
-        "share": 3.0,
-        "avg_price": 22450,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260911",
-        "count": 18,
-        "share": 4.5,
-        "avg_price": 22744,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260915",
-        "count": 6,
-        "share": 3.0,
-        "avg_price": 24767,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260916",
-        "count": 13,
-        "share": 3.2,
-        "avg_price": 22031,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260917",
-        "count": 19,
-        "share": 4.8,
-        "avg_price": 23126,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260918",
-        "count": 32,
-        "share": 8.0,
-        "avg_price": 22450,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260921",
-        "count": 25,
-        "share": 6.2,
-        "avg_price": 22092,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260922",
-        "count": 22,
-        "share": 5.5,
-        "avg_price": 22323,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260923",
-        "count": 23,
-        "share": 5.8,
-        "avg_price": 21904,
-        "observed_depth": 400
-      },
-      {
-        "date": "20260928",
-        "count": 8,
-        "share": 4.0,
-        "avg_price": 20675,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260929",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 20057,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260930",
-        "count": 13,
-        "share": 6.5,
-        "avg_price": 23338,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261001",
-        "count": 11,
-        "share": 5.5,
-        "avg_price": 19118,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261002",
-        "count": 10,
-        "share": 5.0,
-        "avg_price": 19230,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261003",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 21371,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261004",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 20629,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261005",
-        "count": 8,
-        "share": 4.0,
-        "avg_price": 19662,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261006",
-        "count": 9,
-        "share": 4.5,
-        "avg_price": 23289,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261007",
-        "count": 6,
-        "share": 3.0,
-        "avg_price": 22100,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261008",
-        "count": 6,
-        "share": 3.0,
-        "avg_price": 20733,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261009",
-        "count": 4,
-        "share": 2.0,
-        "avg_price": 24925,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261010",
-        "count": 5,
-        "share": 2.5,
-        "avg_price": 21920,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261011",
-        "count": 6,
-        "share": 3.0,
-        "avg_price": 20733,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261012",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 23386,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261013",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 24929,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261014",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 24929,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261015",
-        "count": 10,
-        "share": 5.0,
-        "avg_price": 20520,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261016",
-        "count": 6,
-        "share": 3.0,
-        "avg_price": 22100,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261017",
-        "count": 9,
-        "share": 4.5,
-        "avg_price": 21944,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261018",
-        "count": 9,
-        "share": 4.5,
-        "avg_price": 20822,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261019",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 22500,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261020",
-        "count": 9,
-        "share": 4.5,
-        "avg_price": 22489,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261021",
-        "count": 7,
-        "share": 3.5,
-        "avg_price": 23914,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261022",
-        "count": 5,
-        "share": 2.5,
-        "avg_price": 25920,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261023",
-        "count": 6,
-        "share": 3.0,
-        "avg_price": 25750,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261024",
-        "count": 4,
-        "share": 2.0,
-        "avg_price": 26150,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261025",
-        "count": 5,
-        "share": 2.5,
-        "avg_price": 24920,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261026",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 29850,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261027",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 29850,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261028",
+        "date": "20261203",
         "count": 3,
-        "share": 1.5,
-        "avg_price": 25900,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261029",
-        "count": 4,
-        "share": 2.0,
-        "avg_price": 24425,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261030",
-        "count": 4,
-        "share": 2.0,
-        "avg_price": 26900,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261031",
-        "count": 3,
-        "share": 1.5,
-        "avg_price": 26567,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261101",
-        "count": 3,
-        "share": 1.5,
-        "avg_price": 26567,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261102",
-        "count": 3,
-        "share": 1.5,
-        "avg_price": 26567,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261103",
-        "count": 9,
-        "share": 2.6,
-        "avg_price": 24589,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261104",
-        "count": 7,
-        "share": 2.0,
-        "avg_price": 26800,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261105",
-        "count": 7,
-        "share": 2.0,
-        "avg_price": 26744,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261106",
-        "count": 13,
-        "share": 3.7,
-        "avg_price": 22355,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261107",
-        "count": 12,
-        "share": 3.4,
-        "avg_price": 25592,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261108",
-        "count": 15,
-        "share": 4.3,
-        "avg_price": 24019,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261109",
-        "count": 14,
-        "share": 4.0,
-        "avg_price": 25237,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261110",
-        "count": 13,
-        "share": 3.7,
-        "avg_price": 26502,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261111",
-        "count": 16,
-        "share": 4.6,
-        "avg_price": 24526,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261112",
-        "count": 15,
-        "share": 4.3,
-        "avg_price": 27768,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261113",
-        "count": 8,
-        "share": 2.3,
-        "avg_price": 29965,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261119",
-        "count": 5,
-        "share": 1.4,
-        "avg_price": 29320,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261120",
-        "count": 11,
-        "share": 3.1,
-        "avg_price": 24327,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261121",
-        "count": 7,
-        "share": 2.0,
-        "avg_price": 23814,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261122",
-        "count": 7,
-        "share": 2.0,
-        "avg_price": 24243,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261123",
-        "count": 9,
-        "share": 2.6,
-        "avg_price": 25056,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261124",
-        "count": 9,
-        "share": 2.6,
-        "avg_price": 26267,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261125",
-        "count": 8,
-        "share": 2.3,
-        "avg_price": 25062,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261126",
-        "count": 14,
-        "share": 4.0,
-        "avg_price": 23286,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261127",
-        "count": 21,
-        "share": 6.0,
-        "avg_price": 21419,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261128",
-        "count": 12,
-        "share": 3.4,
-        "avg_price": 22867,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261129",
-        "count": 9,
-        "share": 2.6,
-        "avg_price": 22556,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261130",
-        "count": 10,
-        "share": 2.9,
-        "avg_price": 22840,
-        "observed_depth": 350
-      },
-      {
-        "date": "20261201",
-        "count": 7,
-        "share": 2.0,
-        "avg_price": 24371,
+        "share": 0.9,
+        "avg_price": 23967,
         "observed_depth": 350
       }
     ],
@@ -4804,259 +4291,574 @@
         "share": 0.6,
         "avg_price": 24950,
         "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 2,
+        "share": 0.6,
+        "avg_price": 24950,
+        "observed_depth": 350
       }
     ],
-    "산리오(폼폼푸린)": [
+    "카카오프렌즈(춘식이)": [
       {
         "date": "20260827",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 17000,
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 25200,
         "observed_depth": 200
       },
       {
         "date": "20260828",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 31000,
+        "count": 9,
+        "share": 4.5,
+        "avg_price": 26167,
         "observed_depth": 200
       },
       {
         "date": "20260831",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 17000,
+        "count": 10,
+        "share": 5.0,
+        "avg_price": 22820,
         "observed_depth": 200
       },
       {
         "date": "20260901",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 19500,
+        "count": 8,
+        "share": 4.0,
+        "avg_price": 20575,
         "observed_depth": 200
       },
       {
         "date": "20260902",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 17000,
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 21229,
         "observed_depth": 200
       },
       {
         "date": "20260903",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 31000,
+        "count": 8,
+        "share": 4.0,
+        "avg_price": 24200,
         "observed_depth": 200
       },
       {
         "date": "20260904",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 17000,
+        "count": 5,
+        "share": 2.5,
+        "avg_price": 19760,
         "observed_depth": 200
       },
       {
         "date": "20260907",
-        "count": 4,
-        "share": 1.0,
-        "avg_price": 40762,
+        "count": 20,
+        "share": 5.0,
+        "avg_price": 21520,
         "observed_depth": 400
       },
       {
         "date": "20260908",
-        "count": 3,
-        "share": 0.8,
-        "avg_price": 47017,
+        "count": 20,
+        "share": 5.0,
+        "avg_price": 21315,
         "observed_depth": 400
       },
       {
         "date": "20260909",
-        "count": 4,
-        "share": 1.0,
-        "avg_price": 48662,
+        "count": 15,
+        "share": 3.8,
+        "avg_price": 23227,
         "observed_depth": 400
       },
       {
         "date": "20260910",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 50525,
+        "count": 12,
+        "share": 3.0,
+        "avg_price": 22450,
         "observed_depth": 400
       },
       {
         "date": "20260911",
-        "count": 5,
-        "share": 1.2,
-        "avg_price": 40330,
+        "count": 18,
+        "share": 4.5,
+        "avg_price": 22744,
         "observed_depth": 400
       },
       {
         "date": "20260915",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 20000,
+        "count": 6,
+        "share": 3.0,
+        "avg_price": 24767,
         "observed_depth": 200
       },
       {
         "date": "20260916",
-        "count": 3,
-        "share": 0.8,
-        "avg_price": 33367,
+        "count": 13,
+        "share": 3.2,
+        "avg_price": 22031,
         "observed_depth": 400
       },
       {
         "date": "20260917",
-        "count": 3,
-        "share": 0.8,
-        "avg_price": 24500,
+        "count": 19,
+        "share": 4.8,
+        "avg_price": 23126,
         "observed_depth": 400
       },
       {
         "date": "20260918",
-        "count": 5,
-        "share": 1.2,
-        "avg_price": 45010,
+        "count": 32,
+        "share": 8.0,
+        "avg_price": 22450,
         "observed_depth": 400
       },
       {
         "date": "20260921",
-        "count": 5,
-        "share": 1.2,
-        "avg_price": 43510,
+        "count": 25,
+        "share": 6.2,
+        "avg_price": 22092,
         "observed_depth": 400
       },
       {
         "date": "20260922",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 28500,
+        "count": 22,
+        "share": 5.5,
+        "avg_price": 22323,
         "observed_depth": 400
       },
       {
         "date": "20260923",
-        "count": 3,
-        "share": 0.8,
-        "avg_price": 26333,
+        "count": 23,
+        "share": 5.8,
+        "avg_price": 21904,
         "observed_depth": 400
       },
       {
+        "date": "20260928",
+        "count": 8,
+        "share": 4.0,
+        "avg_price": 20675,
+        "observed_depth": 200
+      },
+      {
         "date": "20260929",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 31500,
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 20057,
         "observed_depth": 200
       },
       {
         "date": "20260930",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 20000,
+        "count": 13,
+        "share": 6.5,
+        "avg_price": 23338,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261001",
+        "count": 11,
+        "share": 5.5,
+        "avg_price": 19118,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261002",
+        "count": 10,
+        "share": 5.0,
+        "avg_price": 19230,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261003",
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 21371,
         "observed_depth": 200
       },
       {
         "date": "20261004",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 20000,
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 20629,
         "observed_depth": 200
       },
       {
         "date": "20261005",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 33400,
+        "count": 8,
+        "share": 4.0,
+        "avg_price": 19662,
         "observed_depth": 200
       },
       {
         "date": "20261006",
-        "count": 3,
-        "share": 1.5,
-        "avg_price": 35233,
+        "count": 9,
+        "share": 4.5,
+        "avg_price": 23289,
         "observed_depth": 200
       },
       {
         "date": "20261007",
         "count": 6,
         "share": 3.0,
-        "avg_price": 35233,
+        "avg_price": 22100,
         "observed_depth": 200
       },
       {
         "date": "20261008",
-        "count": 3,
-        "share": 1.5,
-        "avg_price": 35233,
+        "count": 6,
+        "share": 3.0,
+        "avg_price": 20733,
         "observed_depth": 200
       },
       {
         "date": "20261009",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 33400,
+        "count": 4,
+        "share": 2.0,
+        "avg_price": 24925,
         "observed_depth": 200
       },
       {
         "date": "20261010",
-        "count": 3,
-        "share": 1.5,
-        "avg_price": 35233,
+        "count": 5,
+        "share": 2.5,
+        "avg_price": 21920,
         "observed_depth": 200
       },
       {
         "date": "20261011",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 29900,
+        "count": 6,
+        "share": 3.0,
+        "avg_price": 20733,
         "observed_depth": 200
       },
       {
+        "date": "20261012",
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 23386,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261013",
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 24929,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261014",
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 24929,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261015",
+        "count": 10,
+        "share": 5.0,
+        "avg_price": 20520,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261016",
+        "count": 6,
+        "share": 3.0,
+        "avg_price": 22100,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261017",
+        "count": 9,
+        "share": 4.5,
+        "avg_price": 21944,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261018",
+        "count": 9,
+        "share": 4.5,
+        "avg_price": 20822,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261019",
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 22500,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261020",
+        "count": 9,
+        "share": 4.5,
+        "avg_price": 22489,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261021",
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 23914,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261022",
+        "count": 5,
+        "share": 2.5,
+        "avg_price": 25920,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261023",
+        "count": 6,
+        "share": 3.0,
+        "avg_price": 25750,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261024",
+        "count": 4,
+        "share": 2.0,
+        "avg_price": 26150,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261025",
+        "count": 5,
+        "share": 2.5,
+        "avg_price": 24920,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261026",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 29850,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261027",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 29850,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261028",
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 25900,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261029",
+        "count": 4,
+        "share": 2.0,
+        "avg_price": 24425,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261030",
+        "count": 4,
+        "share": 2.0,
+        "avg_price": 26900,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261031",
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 26567,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261101",
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 26567,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261102",
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 26567,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261103",
+        "count": 9,
+        "share": 2.6,
+        "avg_price": 24589,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261104",
+        "count": 7,
+        "share": 2.0,
+        "avg_price": 26800,
+        "observed_depth": 350
+      },
+      {
         "date": "20261105",
-        "count": 1,
-        "share": 0.3,
-        "avg_price": 31500,
+        "count": 7,
+        "share": 2.0,
+        "avg_price": 26744,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261106",
+        "count": 13,
+        "share": 3.7,
+        "avg_price": 22355,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261107",
+        "count": 12,
+        "share": 3.4,
+        "avg_price": 25592,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261108",
+        "count": 15,
+        "share": 4.3,
+        "avg_price": 24019,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261109",
+        "count": 14,
+        "share": 4.0,
+        "avg_price": 25237,
         "observed_depth": 350
       },
       {
         "date": "20261110",
-        "count": 1,
-        "share": 0.3,
-        "avg_price": 31500,
+        "count": 13,
+        "share": 3.7,
+        "avg_price": 26502,
         "observed_depth": 350
       },
       {
         "date": "20261111",
-        "count": 1,
-        "share": 0.3,
-        "avg_price": 33150,
+        "count": 16,
+        "share": 4.6,
+        "avg_price": 24526,
         "observed_depth": 350
       },
       {
         "date": "20261112",
-        "count": 2,
-        "share": 0.6,
-        "avg_price": 33150,
+        "count": 15,
+        "share": 4.3,
+        "avg_price": 27768,
         "observed_depth": 350
       },
       {
         "date": "20261113",
-        "count": 3,
-        "share": 0.9,
-        "avg_price": 32600,
+        "count": 8,
+        "share": 2.3,
+        "avg_price": 29965,
         "observed_depth": 350
       },
       {
         "date": "20261119",
-        "count": 2,
-        "share": 0.6,
-        "avg_price": 4000,
+        "count": 5,
+        "share": 1.4,
+        "avg_price": 29320,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261120",
+        "count": 11,
+        "share": 3.1,
+        "avg_price": 24327,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261121",
+        "count": 7,
+        "share": 2.0,
+        "avg_price": 23814,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261122",
+        "count": 7,
+        "share": 2.0,
+        "avg_price": 24243,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261123",
+        "count": 9,
+        "share": 2.6,
+        "avg_price": 25056,
         "observed_depth": 350
       },
       {
         "date": "20261124",
-        "count": 1,
-        "share": 0.3,
-        "avg_price": 20000,
+        "count": 9,
+        "share": 2.6,
+        "avg_price": 26267,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261125",
+        "count": 8,
+        "share": 2.3,
+        "avg_price": 25062,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261126",
+        "count": 14,
+        "share": 4.0,
+        "avg_price": 23286,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261127",
+        "count": 21,
+        "share": 6.0,
+        "avg_price": 21419,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261128",
+        "count": 12,
+        "share": 3.4,
+        "avg_price": 22867,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261129",
+        "count": 9,
+        "share": 2.6,
+        "avg_price": 22556,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261130",
+        "count": 10,
+        "share": 2.9,
+        "avg_price": 22840,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261201",
+        "count": 7,
+        "share": 2.0,
+        "avg_price": 24371,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 8,
+        "share": 2.3,
+        "avg_price": 24825,
         "observed_depth": 350
       }
     ],
@@ -5557,322 +5359,266 @@
         "share": 0.9,
         "avg_price": 27267,
         "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 3,
+        "share": 0.9,
+        "avg_price": 27267,
+        "observed_depth": 350
       }
     ],
-    "퍼글러": [
+    "산리오(폼폼푸린)": [
       {
         "date": "20260827",
         "count": 1,
         "share": 0.5,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 200
       },
       {
         "date": "20260828",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 31000,
         "observed_depth": 200
       },
       {
         "date": "20260831",
         "count": 1,
         "share": 0.5,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 200
       },
       {
         "date": "20260901",
         "count": 2,
         "share": 1.0,
-        "avg_price": 13950,
+        "avg_price": 19500,
         "observed_depth": 200
       },
       {
         "date": "20260902",
         "count": 1,
         "share": 0.5,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 200
       },
       {
         "date": "20260903",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 31000,
         "observed_depth": 200
       },
       {
         "date": "20260904",
         "count": 1,
         "share": 0.5,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 200
       },
       {
         "date": "20260907",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 13950,
+        "count": 4,
+        "share": 1.0,
+        "avg_price": 40762,
         "observed_depth": 400
       },
       {
         "date": "20260908",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 13950,
+        "count": 3,
+        "share": 0.8,
+        "avg_price": 47017,
         "observed_depth": 400
       },
       {
         "date": "20260909",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 13950,
+        "count": 4,
+        "share": 1.0,
+        "avg_price": 48662,
         "observed_depth": 400
       },
       {
         "date": "20260910",
         "count": 2,
         "share": 0.5,
-        "avg_price": 13950,
+        "avg_price": 50525,
         "observed_depth": 400
       },
       {
         "date": "20260911",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 13950,
+        "count": 5,
+        "share": 1.2,
+        "avg_price": 40330,
         "observed_depth": 400
       },
       {
         "date": "20260915",
         "count": 1,
         "share": 0.5,
-        "avg_price": 15000,
+        "avg_price": 20000,
         "observed_depth": 200
       },
       {
         "date": "20260916",
-        "count": 4,
-        "share": 1.0,
-        "avg_price": 19175,
+        "count": 3,
+        "share": 0.8,
+        "avg_price": 33367,
         "observed_depth": 400
       },
       {
         "date": "20260917",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 13950,
+        "count": 3,
+        "share": 0.8,
+        "avg_price": 24500,
         "observed_depth": 400
       },
       {
         "date": "20260918",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 13950,
+        "count": 5,
+        "share": 1.2,
+        "avg_price": 45010,
         "observed_depth": 400
       },
       {
         "date": "20260921",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 13950,
+        "count": 5,
+        "share": 1.2,
+        "avg_price": 43510,
         "observed_depth": 400
       },
       {
         "date": "20260922",
         "count": 2,
         "share": 0.5,
-        "avg_price": 13950,
+        "avg_price": 28500,
         "observed_depth": 400
       },
       {
         "date": "20260923",
-        "count": 2,
-        "share": 0.5,
-        "avg_price": 13950,
+        "count": 3,
+        "share": 0.8,
+        "avg_price": 26333,
         "observed_depth": 400
-      },
-      {
-        "date": "20260924",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260926",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20260928",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
       },
       {
         "date": "20260929",
         "count": 1,
         "share": 0.5,
-        "avg_price": 15000,
+        "avg_price": 31500,
         "observed_depth": 200
       },
       {
         "date": "20260930",
         "count": 1,
         "share": 0.5,
-        "avg_price": 15000,
+        "avg_price": 20000,
         "observed_depth": 200
       },
       {
-        "date": "20261001",
+        "date": "20261004",
         "count": 1,
         "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261002",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261003",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
+        "avg_price": 20000,
         "observed_depth": 200
       },
       {
         "date": "20261005",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 33400,
         "observed_depth": 200
       },
       {
         "date": "20261006",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 35233,
         "observed_depth": 200
       },
       {
         "date": "20261007",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
+        "count": 6,
+        "share": 3.0,
+        "avg_price": 35233,
         "observed_depth": 200
       },
       {
         "date": "20261008",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 35233,
         "observed_depth": 200
       },
       {
         "date": "20261009",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 33400,
         "observed_depth": 200
       },
       {
         "date": "20261010",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 35233,
         "observed_depth": 200
       },
       {
         "date": "20261011",
         "count": 1,
         "share": 0.5,
-        "avg_price": 15000,
+        "avg_price": 29900,
         "observed_depth": 200
       },
       {
-        "date": "20261012",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261013",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261015",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261016",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261017",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 15000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261020",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 13900,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261021",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 13900,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261022",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 13900,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261103",
+        "date": "20261105",
         "count": 1,
         "share": 0.3,
-        "avg_price": 15000,
+        "avg_price": 31500,
         "observed_depth": 350
       },
       {
-        "date": "20261106",
+        "date": "20261110",
         "count": 1,
         "share": 0.3,
-        "avg_price": 15000,
+        "avg_price": 31500,
         "observed_depth": 350
       },
       {
-        "date": "20261108",
+        "date": "20261111",
         "count": 1,
         "share": 0.3,
-        "avg_price": 15000,
+        "avg_price": 33150,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261112",
+        "count": 2,
+        "share": 0.6,
+        "avg_price": 33150,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261113",
+        "count": 3,
+        "share": 0.9,
+        "avg_price": 32600,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261119",
+        "count": 2,
+        "share": 0.6,
+        "avg_price": 4000,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261124",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 20000,
         "observed_depth": 350
       }
     ],
@@ -6344,6 +6090,330 @@
         "count": 1,
         "share": 0.3,
         "avg_price": 8900,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 8900,
+        "observed_depth": 350
+      }
+    ],
+    "퍼글러": [
+      {
+        "date": "20260827",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260828",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260831",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260901",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 13950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260902",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260903",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260904",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260907",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260908",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260909",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260910",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260911",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260915",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260916",
+        "count": 4,
+        "share": 1.0,
+        "avg_price": 19175,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260917",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260918",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260921",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260922",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260923",
+        "count": 2,
+        "share": 0.5,
+        "avg_price": 13950,
+        "observed_depth": 400
+      },
+      {
+        "date": "20260924",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260926",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260928",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260929",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20260930",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261001",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261002",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261003",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261005",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261006",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261007",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261008",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261009",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261010",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261011",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261012",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261013",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261015",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261016",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261017",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 15000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261020",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 13900,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261021",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 13900,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261022",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 13900,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261103",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 15000,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261106",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 15000,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261108",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 15000,
         "observed_depth": 350
       }
     ],
@@ -6829,6 +6899,13 @@
         "count": 2,
         "share": 0.6,
         "avg_price": 8900,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 3,
+        "share": 0.9,
+        "avg_price": 14267,
         "observed_depth": 350
       }
     ],
@@ -7998,6 +8075,13 @@
         "share": 2.6,
         "avg_price": 27983,
         "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 13,
+        "share": 3.7,
+        "avg_price": 33462,
+        "observed_depth": 350
       }
     ],
     "빵빵이": [
@@ -8472,6 +8556,13 @@
       },
       {
         "date": "20261124",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 17900,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 0.3,
         "avg_price": 17900,
@@ -9020,6 +9111,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 39900,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 0.3,
         "avg_price": 39900,
@@ -9578,6 +9676,13 @@
         "count": 5,
         "share": 1.4,
         "avg_price": 25020,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 6,
+        "share": 1.7,
+        "avg_price": 26100,
         "observed_depth": 350
       }
     ],
@@ -10551,6 +10656,13 @@
         "share": 0.6,
         "avg_price": 14900,
         "observed_depth": 350
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 19900,
+        "observed_depth": 350
       }
     ],
     "톰과제리": [
@@ -10801,6 +10913,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 22000,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 0.3,
         "avg_price": 22000,
@@ -11716,6 +11835,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 0.3,
+        "avg_price": 19200,
+        "observed_depth": 350
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 0.3,
         "avg_price": 19200,
@@ -12740,6 +12866,13 @@
         "share": 1.5,
         "avg_price": 17407,
         "observed_depth": 200
+      },
+      {
+        "date": "20261203",
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 17407,
+        "observed_depth": 200
       }
     ],
     "가나디": [
@@ -13315,6 +13448,13 @@
         "count": 20,
         "share": 10.0,
         "avg_price": 18550,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261203",
+        "count": 20,
+        "share": 10.0,
+        "avg_price": 19025,
         "observed_depth": 200
       }
     ],
@@ -13978,6 +14118,13 @@
         "share": 10.5,
         "avg_price": 18010,
         "observed_depth": 200
+      },
+      {
+        "date": "20261203",
+        "count": 21,
+        "share": 10.5,
+        "avg_price": 19214,
+        "observed_depth": 200
       }
     ],
     "__미분류__": [
@@ -14379,6 +14526,13 @@
         "share": 3.0,
         "avg_price": 17033,
         "observed_depth": 200
+      },
+      {
+        "date": "20261203",
+        "count": 5,
+        "share": 2.5,
+        "avg_price": 22240,
+        "observed_depth": 200
       }
     ],
     "산리오(기타/통합)": [
@@ -14766,6 +14920,13 @@
         "share": 1.0,
         "avg_price": 29600,
         "observed_depth": 200
+      },
+      {
+        "date": "20261203",
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 30233,
+        "observed_depth": 200
       }
     ],
     "산리오(헬로키티)": [
@@ -15132,6 +15293,13 @@
         "share": 2.0,
         "avg_price": 31062,
         "observed_depth": 200
+      },
+      {
+        "date": "20261203",
+        "count": 7,
+        "share": 3.5,
+        "avg_price": 38343,
+        "observed_depth": 200
       }
     ],
     "톰과제리": [
@@ -15382,6 +15550,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 22000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 0.5,
         "avg_price": 22000,
@@ -15667,6 +15842,295 @@
         "count": 1,
         "share": 0.5,
         "avg_price": 22000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 22000,
+        "observed_depth": 200
+      }
+    ],
+    "카카오프렌즈(기타/통합)": [
+      {
+        "date": "20260901",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 22000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260902",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 22000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260903",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 22000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260904",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 22000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260916",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 22000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260917",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 22000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260918",
+        "count": 8,
+        "share": 8.0,
+        "avg_price": 21000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260921",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 21000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260922",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 22000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260923",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 22000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260930",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 45000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261003",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 22000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261012",
+        "count": 3,
+        "share": 6.0,
+        "avg_price": 24333,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261026",
+        "count": 3,
+        "share": 6.0,
+        "avg_price": 20900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261027",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 21900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261103",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261104",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261105",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261106",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 22000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261107",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261108",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261109",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261110",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 22000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261111",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261112",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261113",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261119",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261120",
+        "count": 5,
+        "share": 2.5,
+        "avg_price": 21980,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261121",
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 23633,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261122",
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 23633,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261123",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261124",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261125",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261126",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261127",
+        "count": 6,
+        "share": 3.0,
+        "avg_price": 21650,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261128",
+        "count": 3,
+        "share": 1.5,
+        "avg_price": 22633,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261129",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 22000,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261130",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261201",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261203",
+        "count": 2,
+        "share": 1.0,
+        "avg_price": 25950,
         "observed_depth": 200
       }
     ],
@@ -15971,280 +16435,12 @@
         "share": 1.0,
         "avg_price": 25950,
         "observed_depth": 200
-      }
-    ],
-    "카카오프렌즈(기타/통합)": [
-      {
-        "date": "20260901",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 22000,
-        "observed_depth": 50
       },
       {
-        "date": "20260902",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 22000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260903",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 22000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260904",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 22000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260916",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 22000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260917",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 22000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260918",
-        "count": 8,
-        "share": 8.0,
-        "avg_price": 21000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260921",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 21000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260922",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 22000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260923",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 22000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260930",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 45000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261003",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 22000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261012",
-        "count": 3,
-        "share": 6.0,
-        "avg_price": 24333,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261026",
-        "count": 3,
-        "share": 6.0,
-        "avg_price": 20900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261027",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 21900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261103",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261104",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261105",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261106",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 22000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261107",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261108",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261109",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261110",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 22000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261111",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261112",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261113",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261119",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261120",
-        "count": 5,
-        "share": 2.5,
-        "avg_price": 21980,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261121",
+        "date": "20261203",
         "count": 3,
         "share": 1.5,
-        "avg_price": 23633,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261122",
-        "count": 3,
-        "share": 1.5,
-        "avg_price": 23633,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261123",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261124",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261125",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261126",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261127",
-        "count": 6,
-        "share": 3.0,
-        "avg_price": 21650,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261128",
-        "count": 3,
-        "share": 1.5,
-        "avg_price": 22633,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261129",
-        "count": 1,
-        "share": 0.5,
-        "avg_price": 22000,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261130",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
-        "observed_depth": 200
-      },
-      {
-        "date": "20261201",
-        "count": 2,
-        "share": 1.0,
-        "avg_price": 25950,
+        "avg_price": 24800,
         "observed_depth": 200
       }
     ],
@@ -17526,6 +17722,13 @@
         "share": 0.5,
         "avg_price": 8900,
         "observed_depth": 200
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 8900,
+        "observed_depth": 200
       }
     ],
     "블루 아카이브": [
@@ -17748,6 +17951,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 0.5,
+        "avg_price": 19200,
+        "observed_depth": 200
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 0.5,
         "avg_price": 19200,
@@ -18457,6 +18667,13 @@
         "share": 2.0,
         "avg_price": 16800,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 16800,
+        "observed_depth": 50
       }
     ],
     "먼작귀/치이카와": [
@@ -18871,6 +19088,13 @@
         "count": 2,
         "share": 4.0,
         "avg_price": 27450,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 3,
+        "share": 6.0,
+        "avg_price": 25100,
         "observed_depth": 50
       }
     ],
@@ -20003,6 +20227,13 @@
         "share": 4.0,
         "avg_price": 21710,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 22050,
+        "observed_depth": 50
       }
     ],
     "빵빵이": [
@@ -20029,6 +20260,22 @@
       }
     ],
     "카카오프렌즈(라이언)": [
+      {
+        "date": "20260827",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260831",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      }
+    ],
+    "카카오프렌즈(어피치)": [
       {
         "date": "20260827",
         "count": 1,
@@ -20211,22 +20458,6 @@
         "count": 1,
         "share": 2.0,
         "avg_price": 14800,
-        "observed_depth": 50
-      }
-    ],
-    "카카오프렌즈(어피치)": [
-      {
-        "date": "20260827",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260831",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
         "observed_depth": 50
       }
     ],
@@ -20753,6 +20984,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 25900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 2.0,
         "avg_price": 25900,
@@ -21669,6 +21907,13 @@
       },
       {
         "date": "20261201",
+        "count": 2,
+        "share": 4.0,
+        "avg_price": 32450,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 2,
         "share": 4.0,
         "avg_price": 32450,
@@ -23179,6 +23424,13 @@
         "share": 14.0,
         "avg_price": 22971,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 7,
+        "share": 14.0,
+        "avg_price": 22971,
+        "observed_depth": 50
       }
     ],
     "먼작귀/치이카와": [
@@ -23754,6 +24006,13 @@
         "count": 9,
         "share": 18.0,
         "avg_price": 26678,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 8,
+        "share": 16.0,
+        "avg_price": 28400,
         "observed_depth": 50
       }
     ],
@@ -24331,6 +24590,13 @@
         "share": 26.0,
         "avg_price": 22723,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 8,
+        "share": 16.0,
+        "avg_price": 21488,
+        "observed_depth": 50
       }
     ],
     "리락쿠마": [
@@ -24896,6 +25162,13 @@
       },
       {
         "date": "20261201",
+        "count": 2,
+        "share": 4.0,
+        "avg_price": 19400,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 2,
         "share": 4.0,
         "avg_price": 19400,
@@ -25758,6 +26031,540 @@
         "share": 2.0,
         "avg_price": 29900,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      }
+    ],
+    "카카오프렌즈(어피치)": [
+      {
+        "date": "20260827",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260828",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260831",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260901",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260902",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260903",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260904",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260907",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260908",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260909",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260910",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260911",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260915",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260916",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260917",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260918",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260921",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260922",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260923",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29900,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260928",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260929",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260930",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261001",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261002",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261003",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261004",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261005",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261006",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261007",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261008",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261009",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261010",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261011",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261012",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261013",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261014",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261015",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261016",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261017",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261018",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261019",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261020",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261021",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261022",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261023",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261025",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261026",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261027",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261028",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261029",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261030",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261031",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261101",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261103",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261104",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261105",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261106",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261107",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261108",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261110",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261112",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261119",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261120",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261121",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261122",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261123",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261124",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261125",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261126",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261127",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261128",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261129",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261130",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261201",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
       }
     ],
     "카카오프렌즈(춘식이)": [
@@ -26313,525 +27120,12 @@
         "share": 2.0,
         "avg_price": 29900,
         "observed_depth": 50
-      }
-    ],
-    "카카오프렌즈(어피치)": [
-      {
-        "date": "20260827",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260828",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260831",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260901",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260902",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260903",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260904",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260907",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260908",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260909",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260910",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260911",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260915",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260916",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260917",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260918",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260921",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260922",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260923",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29900,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260928",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260929",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260930",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261001",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261002",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261003",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261004",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261005",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261006",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261007",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261008",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261009",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261010",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261011",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261012",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261013",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261014",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261015",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261016",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261017",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261018",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261019",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261020",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261021",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261022",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261023",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261025",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261026",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261027",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261028",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261029",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261030",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261031",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261101",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261103",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261104",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261105",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261106",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261107",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261108",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261110",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261112",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261119",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261120",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261121",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261122",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261123",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261124",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261125",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261126",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261127",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261128",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261129",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261130",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
-        "observed_depth": 50
       },
       {
-        "date": "20261201",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29900,
+        "date": "20261203",
+        "count": 3,
+        "share": 6.0,
+        "avg_price": 24767,
         "observed_depth": 50
       }
     ],
@@ -27377,6 +27671,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 39900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 2.0,
         "avg_price": 39900,
@@ -27932,6 +28233,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 30000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 2.0,
         "avg_price": 30000,
@@ -28992,6 +29300,13 @@
         "share": 4.0,
         "avg_price": 27400,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 3,
+        "share": 6.0,
+        "avg_price": 31267,
+        "observed_depth": 50
       }
     ],
     "호빵맨": [
@@ -29416,6 +29731,155 @@
         "share": 2.0,
         "avg_price": 19900,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 19900,
+        "observed_depth": 50
+      }
+    ],
+    "카카오프렌즈(기타/통합)": [
+      {
+        "date": "20260828",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 45000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260903",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 45000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260907",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 45000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260908",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 45000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260909",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 45000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260911",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 35000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260917",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 22000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260918",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 25500,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260921",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260922",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260923",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 29000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20261007",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261012",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261013",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261014",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261015",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261017",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261019",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261021",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261127",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29000,
+        "observed_depth": 50
       }
     ],
     "산리오(폼폼푸린)": [
@@ -29585,148 +30049,6 @@
         "count": 1,
         "share": 2.0,
         "avg_price": 20000,
-        "observed_depth": 50
-      }
-    ],
-    "카카오프렌즈(기타/통합)": [
-      {
-        "date": "20260828",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 45000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260903",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 45000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260907",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 45000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260908",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 45000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260909",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 45000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260911",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 35000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260917",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 22000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260918",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 25500,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260921",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260922",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260923",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 29000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20261007",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261012",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261013",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261014",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261015",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261017",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261019",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261021",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261127",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 29000,
         "observed_depth": 50
       }
     ],
@@ -30154,6 +30476,13 @@
       },
       {
         "date": "20261128",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 25000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 2.0,
         "avg_price": 25000,
@@ -30736,6 +31065,13 @@
         "share": 22.0,
         "avg_price": 16255,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 10,
+        "share": 20.0,
+        "avg_price": 16400,
+        "observed_depth": 50
       }
     ],
     "__미분류__": [
@@ -31284,6 +31620,13 @@
         "share": 8.0,
         "avg_price": 13650,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 3,
+        "share": 6.0,
+        "avg_price": 11567,
+        "observed_depth": 50
       }
     ],
     "카카오프렌즈(죠르디)": [
@@ -31786,6 +32129,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 2.0,
         "avg_price": 20000,
@@ -32306,6 +32656,526 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      }
+    ],
+    "카카오프렌즈(어피치)": [
+      {
+        "date": "20260827",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260828",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260831",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260901",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260902",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260903",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260904",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260907",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 17000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260908",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 17000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260909",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 20000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260910",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 20000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260911",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 20000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260915",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260916",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 20000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260917",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 17000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260918",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 20000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260921",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 20000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260922",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 20000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260923",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 20000,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260928",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260929",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260930",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261001",
+        "count": 2,
+        "share": 4.0,
+        "avg_price": 19500,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261002",
+        "count": 2,
+        "share": 4.0,
+        "avg_price": 19500,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261003",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261004",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261005",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261006",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261007",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261008",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261009",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261010",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261011",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261012",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261013",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261014",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261015",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261016",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261017",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261018",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261019",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261020",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261021",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261022",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261023",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261024",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261025",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261029",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261031",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261101",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261102",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261103",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261104",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261105",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261106",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261107",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261108",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261109",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261110",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261111",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261112",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261113",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261122",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261123",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261124",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261125",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261126",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261127",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261128",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261129",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261130",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261201",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 20000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 2.0,
         "avg_price": 20000,
@@ -32844,611 +33714,12 @@
         "share": 8.0,
         "avg_price": 22200,
         "observed_depth": 50
-      }
-    ],
-    "카카오프렌즈(어피치)": [
-      {
-        "date": "20260827",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
       },
       {
-        "date": "20260828",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260831",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260901",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260902",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260903",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260904",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260907",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260908",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260909",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 20000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260910",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 20000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260911",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 20000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260915",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260916",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 20000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260917",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260918",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 20000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260921",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 20000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260922",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 20000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260923",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 20000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260928",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260929",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260930",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261001",
+        "date": "20261203",
         "count": 2,
         "share": 4.0,
-        "avg_price": 19500,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261002",
-        "count": 2,
-        "share": 4.0,
-        "avg_price": 19500,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261003",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261004",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261005",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261006",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261007",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261008",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261009",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261010",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261011",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261012",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261013",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261014",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261015",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261016",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261017",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261018",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261019",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261020",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261021",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261022",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261023",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261024",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261025",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261029",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261031",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261101",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261102",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261103",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261104",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261105",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261106",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261107",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261108",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261109",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261110",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261111",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261112",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261113",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261122",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261123",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261124",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261125",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261126",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261127",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261128",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261129",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261130",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261201",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 20000,
-        "observed_depth": 50
-      }
-    ],
-    "산리오(폼폼푸린)": [
-      {
-        "date": "20260827",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260828",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260831",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260901",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260902",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260903",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260904",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 17000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260907",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 17000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260908",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 17000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260911",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 17000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260917",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 22000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260921",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 22000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260923",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 22000,
-        "observed_depth": 100
-      },
-      {
-        "date": "20261119",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 4000,
+        "avg_price": 24950,
         "observed_depth": 50
       }
     ],
@@ -33921,322 +34192,112 @@
         "share": 2.0,
         "avg_price": 29900,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 29900,
+        "observed_depth": 50
       }
     ],
-    "퍼글러": [
+    "산리오(폼폼푸린)": [
       {
         "date": "20260827",
         "count": 1,
         "share": 2.0,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 50
       },
       {
         "date": "20260828",
         "count": 1,
         "share": 2.0,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 50
       },
       {
         "date": "20260831",
         "count": 1,
         "share": 2.0,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 50
       },
       {
         "date": "20260901",
-        "count": 2,
-        "share": 4.0,
-        "avg_price": 13950,
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 17000,
         "observed_depth": 50
       },
       {
         "date": "20260902",
         "count": 1,
         "share": 2.0,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 50
       },
       {
         "date": "20260903",
         "count": 1,
         "share": 2.0,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 50
       },
       {
         "date": "20260904",
         "count": 1,
         "share": 2.0,
-        "avg_price": 15000,
+        "avg_price": 17000,
         "observed_depth": 50
       },
       {
         "date": "20260907",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 17000,
         "observed_depth": 100
       },
       {
         "date": "20260908",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260909",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260910",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 17000,
         "observed_depth": 100
       },
       {
         "date": "20260911",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260915",
         "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260916",
-        "count": 4,
-        "share": 4.0,
-        "avg_price": 19175,
+        "share": 1.0,
+        "avg_price": 17000,
         "observed_depth": 100
       },
       {
         "date": "20260917",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260918",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 22000,
         "observed_depth": 100
       },
       {
         "date": "20260921",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
-        "observed_depth": 100
-      },
-      {
-        "date": "20260922",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 22000,
         "observed_depth": 100
       },
       {
         "date": "20260923",
-        "count": 2,
-        "share": 2.0,
-        "avg_price": 13950,
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 22000,
         "observed_depth": 100
       },
       {
-        "date": "20260924",
+        "date": "20261119",
         "count": 1,
         "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260926",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260928",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260929",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20260930",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261001",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261002",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261003",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261005",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261006",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261007",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261008",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261009",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261010",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261011",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261012",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261013",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261015",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261016",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261017",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261020",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 13900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261021",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 13900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261022",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 13900,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261103",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261106",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
-        "observed_depth": 50
-      },
-      {
-        "date": "20261108",
-        "count": 1,
-        "share": 2.0,
-        "avg_price": 15000,
+        "avg_price": 4000,
         "observed_depth": 50
       }
     ],
@@ -34708,6 +34769,330 @@
         "count": 1,
         "share": 2.0,
         "avg_price": 8900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 8900,
+        "observed_depth": 50
+      }
+    ],
+    "퍼글러": [
+      {
+        "date": "20260827",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260828",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260831",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260901",
+        "count": 2,
+        "share": 4.0,
+        "avg_price": 13950,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260902",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260903",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260904",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260907",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260908",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260909",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260910",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260911",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260915",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260916",
+        "count": 4,
+        "share": 4.0,
+        "avg_price": 19175,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260917",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260918",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260921",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260922",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260923",
+        "count": 2,
+        "share": 2.0,
+        "avg_price": 13950,
+        "observed_depth": 100
+      },
+      {
+        "date": "20260924",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260926",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260928",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260929",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20260930",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261001",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261002",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261003",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261005",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261006",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261007",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261008",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261009",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261010",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261011",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261012",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261013",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261015",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261016",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261017",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261020",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 13900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261021",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 13900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261022",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 13900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261103",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261106",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261108",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 15000,
         "observed_depth": 50
       }
     ],
@@ -35190,6 +35575,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 8900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 2.0,
         "avg_price": 8900,
@@ -36441,6 +36833,13 @@
         "share": 2.0,
         "avg_price": 7900,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 7900,
+        "observed_depth": 50
       }
     ],
     "리락쿠마": [
@@ -36992,6 +37391,13 @@
       },
       {
         "date": "20261201",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 8800,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 2.0,
         "avg_price": 8800,
@@ -37572,6 +37978,13 @@
         "share": 22.0,
         "avg_price": 13673,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 13,
+        "share": 26.0,
+        "avg_price": 13600,
+        "observed_depth": 50
       }
     ],
     "잔망루피": [
@@ -37880,6 +38293,13 @@
       },
       {
         "date": "20261124",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 17900,
+        "observed_depth": 50
+      },
+      {
+        "date": "20261203",
         "count": 1,
         "share": 2.0,
         "avg_price": 17900,
@@ -38495,33 +38915,6 @@
         "observed_depth": 50
       }
     ],
-    "산리오(포차코)": [
-      {
-        "date": "20260923",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 16800,
-        "observed_depth": 100
-      }
-    ],
-    "산리오(마이멜로디)": [
-      {
-        "date": "20260923",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 16800,
-        "observed_depth": 100
-      }
-    ],
-    "산리오(시나모롤)": [
-      {
-        "date": "20260923",
-        "count": 1,
-        "share": 1.0,
-        "avg_price": 16800,
-        "observed_depth": 100
-      }
-    ],
     "산리오(기타/통합)": [
       {
         "date": "20260923",
@@ -38620,6 +39013,40 @@
         "share": 2.0,
         "avg_price": 10000,
         "observed_depth": 50
+      },
+      {
+        "date": "20261203",
+        "count": 1,
+        "share": 2.0,
+        "avg_price": 10000,
+        "observed_depth": 50
+      }
+    ],
+    "산리오(시나모롤)": [
+      {
+        "date": "20260923",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 16800,
+        "observed_depth": 100
+      }
+    ],
+    "산리오(마이멜로디)": [
+      {
+        "date": "20260923",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 16800,
+        "observed_depth": 100
+      }
+    ],
+    "산리오(포차코)": [
+      {
+        "date": "20260923",
+        "count": 1,
+        "share": 1.0,
+        "avg_price": 16800,
+        "observed_depth": 100
       }
     ],
     "카카오프렌즈": [
