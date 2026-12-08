@@ -2,31 +2,31 @@
   "전체": {
     "analyzed_count": 350,
     "card_1_sov": {
-      "top_ip_share": "32.6%",
+      "top_ip_share": "32.0%",
       "top_ip_name": "먼작귀/치이카와",
-      "ip_product_count": 114,
+      "ip_product_count": 112,
       "total_count": 350
     },
     "card_2_price_and_usp": {
-      "avg_price": 30134,
-      "packaging_ratio": 9.4,
-      "engraving_ratio": 1.1,
-      "exclusive_ratio": 46.9,
+      "avg_price": 31142,
+      "packaging_ratio": 10.3,
+      "engraving_ratio": 0.6,
+      "exclusive_ratio": 46.6,
       "price_tier_matrix": {
         "1만원 미만": {
-          "count": 28,
-          "share": 8.0,
-          "avg_price": 8964,
+          "count": 26,
+          "share": 7.4,
+          "avg_price": 8915,
           "top_brands": [
-            "먼작귀(팬시)",
             "바쏠",
-            "코코도르"
+            "먼작귀(팬시)",
+            "굴강"
           ]
         },
         "1만원대": {
-          "count": 96,
-          "share": 27.4,
-          "avg_price": 14995,
+          "count": 92,
+          "share": 26.3,
+          "avg_price": 15148,
           "top_brands": [
             "가나디",
             "굴강",
@@ -34,9 +34,9 @@
           ]
         },
         "2만원대": {
-          "count": 72,
-          "share": 20.6,
-          "avg_price": 25723,
+          "count": 78,
+          "share": 22.3,
+          "avg_price": 25628,
           "top_brands": [
             "캐릭터침구",
             "가나디",
@@ -44,33 +44,33 @@
           ]
         },
         "3만원대": {
-          "count": 90,
-          "share": 25.7,
-          "avg_price": 35648,
+          "count": 79,
+          "share": 22.6,
+          "avg_price": 35496,
           "top_brands": [
             "스탠리",
-            "스타벅스(공식스토어)",
-            "레고트"
+            "레고트",
+            "스타벅스(공식스토어)"
           ]
         },
         "4만원대": {
-          "count": 24,
-          "share": 6.9,
-          "avg_price": 44668,
+          "count": 30,
+          "share": 8.6,
+          "avg_price": 44878,
           "top_brands": [
             "스탠리",
             "크로우캐년",
-            "이딸라"
+            "맥파이앤타이거(리빙)"
           ]
         },
         "5만원 이상": {
-          "count": 40,
-          "share": 11.4,
-          "avg_price": 68096,
+          "count": 45,
+          "share": 12.9,
+          "avg_price": 69440,
           "top_brands": [
             "빌레로이앤보흐",
-            "스탠리",
-            "다니엘트루스"
+            "웨지우드",
+            "스탠리"
           ]
         }
       }
@@ -85,8 +85,8 @@
       "rising_keywords_top31_100": [
         "먼작귀/치이카와",
         "가나디",
-        "캐릭터/팬시-침구",
-        "기타 캐릭터/팬시"
+        "기타 캐릭터/팬시",
+        "몬치치"
       ],
       "top_options": [
         "선물포장",
@@ -119,114 +119,108 @@
     },
     "card_4_rising_stars": [
       {
-        "brand": "코코도르",
-        "product_name": "[홀리데이 한정판] 크리스마스 고체탈취제 190g 3개입 선물세트 X 1개 + 메세지카드 증정",
-        "price": "17,900원",
+        "brand": "스탠리",
+        "product_name": "[스탠리공식유통사] 퀜처 H2.0 플로우스테이트 텀블러 591ml",
+        "price": "33,000원",
         "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/14595195",
-        "rank_delta": 28,
+        "url": "https://gift.kakao.com/product/7868266",
+        "rank_delta": 12,
         "is_new_entry": false,
-        "product_id": "14595195",
-        "rank": 2,
+        "product_id": "7868266",
+        "rank": 10,
         "category": "리빙 전체",
         "ranking_contexts": [
           {
             "category": "리빙 전체",
-            "rank": 2,
+            "rank": 10,
+            "rank_delta": 12,
+            "is_new_entry": false
+          }
+        ]
+      },
+      {
+        "brand": "말랑필로우",
+        "product_name": "나도 이제 멍집사 강아지 바디필로우 안고자는 긴 쿠션 베개 동물 모찌 롱 대형 애착 인형 꿀잠 이상한 선물 귀여운 쓸데없는 쓸모없는 신박한",
+        "price": "21,400원",
+        "character_ip": "기타 캐릭터/팬시",
+        "url": "https://gift.kakao.com/product/11539740",
+        "rank_delta": 11,
+        "is_new_entry": false,
+        "product_id": "11539740",
+        "rank": 12,
+        "category": "침구/패브릭",
+        "ranking_contexts": [
+          {
+            "category": "침구/패브릭",
+            "rank": 12,
+            "rank_delta": 11,
+            "is_new_entry": false
+          },
+          {
+            "category": "리빙 전체",
+            "rank": 141,
+            "rank_delta": "NEW",
+            "is_new_entry": true
+          }
+        ]
+      },
+      {
+        "brand": "스탠리",
+        "product_name": "[스탠리공식유통사] 아이스플로우 플립 스트로 2.0 텀블러 887ml",
+        "price": "36,750원",
+        "character_ip": "일반/비IP 상품",
+        "url": "https://gift.kakao.com/product/7868778",
+        "rank_delta": 28,
+        "is_new_entry": false,
+        "product_id": "7868778",
+        "rank": 17,
+        "category": "리빙 전체",
+        "ranking_contexts": [
+          {
+            "category": "리빙 전체",
+            "rank": 17,
             "rank_delta": 28,
             "is_new_entry": false
           }
         ]
       },
       {
-        "brand": "코코도르",
-        "product_name": "고체탈취제 190g X 4개 | 실내탈취제 초강력 실내 냄새 제거 집들이선물템",
-        "price": "18,900원",
-        "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/14252208",
-        "rank_delta": 14,
+        "brand": "캐릭터침구",
+        "product_name": "[단독]\"안아주라구스\" 애착 구스 오리인형 바디필로우 130cm+키링 증정",
+        "price": "13,900원",
+        "character_ip": "캐릭터/팬시-침구",
+        "url": "https://gift.kakao.com/product/3833938",
+        "rank_delta": 18,
         "is_new_entry": false,
-        "product_id": "14252208",
-        "rank": 11,
-        "category": "리빙 전체",
-        "ranking_contexts": [
-          {
-            "category": "리빙 전체",
-            "rank": 11,
-            "rank_delta": 14,
-            "is_new_entry": false
-          }
-        ]
-      },
-      {
-        "brand": "브라운물티슈",
-        "product_name": "브라운 1등급 프리미엄 엣지 카키 물티슈 70매 캡형 20팩 (출산/임신선물) 브라운물티슈",
-        "price": "54,900원",
-        "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/14584310",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "14584310",
-        "rank": 12,
-        "category": "리빙 전체",
-        "ranking_contexts": [
-          {
-            "category": "리빙 전체",
-            "rank": 12,
-            "rank_delta": "NEW",
-            "is_new_entry": true
-          }
-        ]
-      },
-      {
-        "brand": "프렌즈리빙LC",
-        "product_name": "생일자취집들이 [단독/예약배송] \"100cm 빅사이즈\" New 춘식이 대형 롱 바디필로우 인형 쿠션 모찌 베개 생일 친구 집들이 이사 선물",
-        "price": "35,900원",
-        "character_ip": "카카오프렌즈(춘식이)",
-        "url": "https://gift.kakao.com/product/11117749",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "11117749",
-        "rank": 12,
-        "category": "침구/패브릭",
-        "ranking_contexts": [
-          {
-            "category": "침구/패브릭",
-            "rank": 12,
-            "rank_delta": "NEW",
-            "is_new_entry": true
-          },
-          {
-            "category": "리빙 전체",
-            "rank": 159,
-            "rank_delta": "NEW",
-            "is_new_entry": true
-          }
-        ]
-      },
-      {
-        "brand": "쉬즈홈",
-        "product_name": "\"집들이선물\" 집순이 맞춤! 슬리브/메이트 등받이 삼각쿠션 필로우 베개 등쿠션 (대형) 22종",
-        "price": "28,900원",
-        "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/1242861",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "1242861",
+        "product_id": "3833938",
         "rank": 17,
         "category": "침구/패브릭",
         "ranking_contexts": [
           {
             "category": "침구/패브릭",
             "rank": 17,
-            "rank_delta": "NEW",
-            "is_new_entry": true
-          },
+            "rank_delta": 18,
+            "is_new_entry": false
+          }
+        ]
+      },
+      {
+        "brand": "오브제바이쿤달(디퓨저)",
+        "product_name": "행운선물 [퍼 코스터 증정] 오브제바이쿤달 클로버 디퓨저 홀리데이 에디션 기프트세트",
+        "price": "33,000원",
+        "character_ip": "일반/비IP 상품",
+        "url": "https://gift.kakao.com/product/13550210",
+        "rank_delta": 18,
+        "is_new_entry": false,
+        "product_id": "13550210",
+        "rank": 18,
+        "category": "리빙 전체",
+        "ranking_contexts": [
           {
             "category": "리빙 전체",
-            "rank": 193,
-            "rank_delta": "NEW",
-            "is_new_entry": true
+            "rank": 18,
+            "rank_delta": 18,
+            "is_new_entry": false
           }
         ]
       }
@@ -235,31 +229,31 @@
   "리빙 전체": {
     "analyzed_count": 200,
     "card_1_sov": {
-      "top_ip_share": "26.5%",
-      "top_ip_name": "먼작귀/치이카와",
-      "ip_product_count": 53,
+      "top_ip_share": "24.5%",
+      "top_ip_name": "가나디",
+      "ip_product_count": 49,
       "total_count": 200
     },
     "card_2_price_and_usp": {
-      "avg_price": 32907,
-      "packaging_ratio": 13.0,
-      "engraving_ratio": 1.0,
+      "avg_price": 34479,
+      "packaging_ratio": 14.5,
+      "engraving_ratio": 0.5,
       "exclusive_ratio": 53.0,
       "price_tier_matrix": {
         "1만원 미만": {
-          "count": 14,
-          "share": 7.0,
-          "avg_price": 9157,
+          "count": 13,
+          "share": 6.5,
+          "avg_price": 9207,
           "top_brands": [
-            "먼작귀(팬시)",
             "바쏠",
-            "코코도르"
+            "코코도르",
+            "먼작귀(팬시)"
           ]
         },
         "1만원대": {
-          "count": 47,
-          "share": 23.5,
-          "avg_price": 14961,
+          "count": 43,
+          "share": 21.5,
+          "avg_price": 15436,
           "top_brands": [
             "가나디",
             "굴강",
@@ -267,43 +261,43 @@
           ]
         },
         "2만원대": {
-          "count": 39,
-          "share": 19.5,
-          "avg_price": 25921,
+          "count": 41,
+          "share": 20.5,
+          "avg_price": 25991,
           "top_brands": [
             "캐릭터침구",
-            "가나디",
-            "캐릭터주방"
+            "캐릭터주방",
+            "데일리라이크 (키친)"
           ]
         },
         "3만원대": {
-          "count": 56,
-          "share": 28.0,
-          "avg_price": 35732,
+          "count": 51,
+          "share": 25.5,
+          "avg_price": 35535,
           "top_brands": [
             "스탠리",
-            "스타벅스(공식스토어)",
-            "레고트"
+            "레고트",
+            "스타벅스(공식스토어)"
           ]
         },
         "4만원대": {
-          "count": 14,
-          "share": 7.0,
-          "avg_price": 44885,
+          "count": 19,
+          "share": 9.5,
+          "avg_price": 44931,
           "top_brands": [
             "스탠리",
-            "탬버린즈",
-            "산타마리아노벨라"
+            "렉슨",
+            "탬버린즈"
           ]
         },
         "5만원 이상": {
-          "count": 30,
-          "share": 15.0,
-          "avg_price": 70328,
+          "count": 33,
+          "share": 16.5,
+          "avg_price": 72145,
           "top_brands": [
-            "빌레로이앤보흐",
-            "딥티크",
-            "다니엘트루스"
+            "다니엘트루스",
+            "피에브",
+            "빌레로이앤보흐"
           ]
         }
       }
@@ -318,7 +312,8 @@
       "rising_keywords_top31_100": [
         "가나디",
         "먼작귀/치이카와",
-        "카카오프렌즈(춘식이), 카카오프렌즈(라이언), 카카오프렌즈(기타/통합), 톰과제리"
+        "기타 캐릭터/팬시",
+        "카카오프렌즈(춘식이), 카카오프렌즈(기타/통합)"
       ],
       "top_options": [
         "선물포장",
@@ -351,102 +346,102 @@
     },
     "card_4_rising_stars": [
       {
-        "brand": "코코도르",
-        "product_name": "[홀리데이 한정판] 크리스마스 고체탈취제 190g 3개입 선물세트 X 1개 + 메세지카드 증정",
-        "price": "17,900원",
+        "brand": "스탠리",
+        "product_name": "[스탠리공식유통사] 퀜처 H2.0 플로우스테이트 텀블러 591ml",
+        "price": "33,000원",
         "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/14595195",
-        "rank_delta": 28,
+        "url": "https://gift.kakao.com/product/7868266",
+        "rank_delta": 12,
         "is_new_entry": false,
-        "product_id": "14595195",
-        "rank": 2,
+        "product_id": "7868266",
+        "rank": 10,
         "category": "리빙 전체",
         "ranking_contexts": [
           {
             "category": "리빙 전체",
-            "rank": 2,
+            "rank": 10,
+            "rank_delta": 12,
+            "is_new_entry": false
+          }
+        ]
+      },
+      {
+        "brand": "스탠리",
+        "product_name": "[스탠리공식유통사] 아이스플로우 플립 스트로 2.0 텀블러 887ml",
+        "price": "36,750원",
+        "character_ip": "일반/비IP 상품",
+        "url": "https://gift.kakao.com/product/7868778",
+        "rank_delta": 28,
+        "is_new_entry": false,
+        "product_id": "7868778",
+        "rank": 17,
+        "category": "리빙 전체",
+        "ranking_contexts": [
+          {
+            "category": "리빙 전체",
+            "rank": 17,
             "rank_delta": 28,
             "is_new_entry": false
           }
         ]
       },
       {
-        "brand": "코코도르",
-        "product_name": "고체탈취제 190g X 4개 | 실내탈취제 초강력 실내 냄새 제거 집들이선물템",
-        "price": "18,900원",
+        "brand": "오브제바이쿤달(디퓨저)",
+        "product_name": "행운선물 [퍼 코스터 증정] 오브제바이쿤달 클로버 디퓨저 홀리데이 에디션 기프트세트",
+        "price": "33,000원",
         "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/14252208",
-        "rank_delta": 14,
+        "url": "https://gift.kakao.com/product/13550210",
+        "rank_delta": 18,
         "is_new_entry": false,
-        "product_id": "14252208",
-        "rank": 11,
-        "category": "리빙 전체",
-        "ranking_contexts": [
-          {
-            "category": "리빙 전체",
-            "rank": 11,
-            "rank_delta": 14,
-            "is_new_entry": false
-          }
-        ]
-      },
-      {
-        "brand": "브라운물티슈",
-        "product_name": "브라운 1등급 프리미엄 엣지 카키 물티슈 70매 캡형 20팩 (출산/임신선물) 브라운물티슈",
-        "price": "54,900원",
-        "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/14584310",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "14584310",
-        "rank": 12,
-        "category": "리빙 전체",
-        "ranking_contexts": [
-          {
-            "category": "리빙 전체",
-            "rank": 12,
-            "rank_delta": "NEW",
-            "is_new_entry": true
-          }
-        ]
-      },
-      {
-        "brand": "탬버린즈",
-        "product_name": "\"카디퓨저 1위\" [리본포장] 카 디퓨저 차량용 방향제",
-        "price": "46,500원",
-        "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/9788037",
-        "rank_delta": 21,
-        "is_new_entry": false,
-        "product_id": "9788037",
+        "product_id": "13550210",
         "rank": 18,
         "category": "리빙 전체",
         "ranking_contexts": [
           {
             "category": "리빙 전체",
             "rank": 18,
-            "rank_delta": 21,
+            "rank_delta": 18,
             "is_new_entry": false
           }
         ]
       },
       {
-        "brand": "코코도르",
-        "product_name": "\"완판행진\" 고체 탈취제 300g X 3개 | 에어워셔 실내탈취제 냄새 제거 집들이선물 신혼선물추천",
-        "price": "31,900원",
+        "brand": "스탠리",
+        "product_name": "[스탠리공식유통사] 카페 투 고 트래블 머그 473ml",
+        "price": "42,000원",
         "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/13719731",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "13719731",
-        "rank": 21,
+        "url": "https://gift.kakao.com/product/11483865",
+        "rank_delta": 17,
+        "is_new_entry": false,
+        "product_id": "11483865",
+        "rank": 24,
         "category": "리빙 전체",
         "ranking_contexts": [
           {
             "category": "리빙 전체",
-            "rank": 21,
-            "rank_delta": "NEW",
-            "is_new_entry": true
+            "rank": 24,
+            "rank_delta": 17,
+            "is_new_entry": false
+          }
+        ]
+      },
+      {
+        "brand": "스타벅스(공식스토어)",
+        "product_name": "\"핑크파우치증정+무료각인\" [각인] 뉴턴 하우스 텀블러 355ml (2종 택 1) +에코텀블러음료쿠폰(카톡발송)",
+        "price": "35,000원",
+        "character_ip": "일반/비IP 상품",
+        "url": "https://gift.kakao.com/product/9158489",
+        "rank_delta": 11,
+        "is_new_entry": false,
+        "product_id": "9158489",
+        "rank": 31,
+        "category": "리빙 전체",
+        "ranking_contexts": [
+          {
+            "category": "리빙 전체",
+            "rank": 31,
+            "rank_delta": 11,
+            "is_new_entry": false
           }
         ]
       }
@@ -455,31 +450,31 @@
   "팬시/문구/취미 (IP핵심)": {
     "analyzed_count": 50,
     "card_1_sov": {
-      "top_ip_share": "64.0%",
+      "top_ip_share": "62.0%",
       "top_ip_name": "먼작귀/치이카와",
-      "ip_product_count": 32,
+      "ip_product_count": 31,
       "total_count": 50
     },
     "card_2_price_and_usp": {
-      "avg_price": 15952,
+      "avg_price": 15552,
       "packaging_ratio": 0.0,
-      "engraving_ratio": 2.0,
+      "engraving_ratio": 0.0,
       "exclusive_ratio": 14.0,
       "price_tier_matrix": {
         "1만원 미만": {
           "count": 10,
           "share": 20.0,
-          "avg_price": 8450,
+          "avg_price": 8370,
           "top_brands": [
             "먼작귀(팬시)",
-            "캐릭터팬시",
+            "굴강",
             "인형"
           ]
         },
         "1만원대": {
           "count": 29,
           "share": 58.0,
-          "avg_price": 14341,
+          "avg_price": 14079,
           "top_brands": [
             "가나디",
             "굴강",
@@ -487,23 +482,22 @@
           ]
         },
         "2만원대": {
-          "count": 8,
-          "share": 16.0,
-          "avg_price": 23825,
+          "count": 9,
+          "share": 18.0,
+          "avg_price": 23511,
           "top_brands": [
-            "먼작귀(팬시)",
+            "프렌즈리빙LC",
             "가나디",
             "한국조폐공사(굿즈)"
           ]
         },
         "3만원대": {
-          "count": 3,
-          "share": 6.0,
-          "avg_price": 35533,
+          "count": 2,
+          "share": 4.0,
+          "avg_price": 37000,
           "top_brands": [
             "먼작귀(팬시)",
-            "잼먹",
-            "가나디"
+            "소니엔젤"
           ]
         },
         "4만원대": {
@@ -522,16 +516,16 @@
     },
     "card_3_recommended_keywords": {
       "stable_keywords_top30": [
-        "먼작귀/치이카와",
         "가나디",
+        "먼작귀/치이카와",
         "기타 캐릭터/팬시",
         "카카오프렌즈(춘식이), 카카오프렌즈(기타/통합)"
       ],
       "rising_keywords_top31_100": [
         "먼작귀/치이카와",
-        "가나디",
+        "카카오프렌즈(춘식이)",
         "기타 캐릭터/팬시",
-        "카카오프렌즈(춘식이), 카카오프렌즈(라이언), 카카오프렌즈(어피치), 카카오프렌즈(죠르디)"
+        "몬치치"
       ],
       "top_options": [
         "선물포장",
@@ -564,100 +558,100 @@
     },
     "card_4_rising_stars": [
       {
-        "brand": "한국조폐공사(굿즈)",
-        "product_name": "2027 프리미엄 돈달력 (탁상형)",
-        "price": "18,000원",
-        "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/14626770",
-        "rank_delta": 10,
-        "is_new_entry": false,
-        "product_id": "14626770",
-        "rank": 17,
-        "category": "팬시/문구/취미 (IP핵심)",
-        "ranking_contexts": [
-          {
-            "category": "팬시/문구/취미 (IP핵심)",
-            "rank": 17,
-            "rank_delta": 10,
-            "is_new_entry": false
-          }
-        ]
-      },
-      {
-        "brand": "캐릭터팬시",
-        "product_name": "몬치치 2027 A4 탁상 캘린더 달력 (데스크 책상 새해 신년 선물 플랜 월간 날짜 데스크 친구 가족 응원 캐릭터)",
-        "price": "11,900원",
-        "character_ip": "몬치치",
-        "url": "https://gift.kakao.com/product/14439923",
-        "rank_delta": 10,
-        "is_new_entry": false,
-        "product_id": "14439923",
-        "rank": 21,
-        "category": "팬시/문구/취미 (IP핵심)",
-        "ranking_contexts": [
-          {
-            "category": "팬시/문구/취미 (IP핵심)",
-            "rank": 21,
-            "rank_delta": 10,
-            "is_new_entry": false
-          }
-        ]
-      },
-      {
-        "brand": "먼작귀(팬시)",
-        "product_name": "[먼작귀] 치이카와 데스크매트 3종 (택1) (치이카와, 하치와레, 우사기)",
-        "price": "20,000원",
-        "character_ip": "먼작귀/치이카와",
-        "url": "https://gift.kakao.com/product/14506486",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "14506486",
-        "rank": 36,
-        "category": "팬시/문구/취미 (IP핵심)",
-        "ranking_contexts": [
-          {
-            "category": "팬시/문구/취미 (IP핵심)",
-            "rank": 36,
-            "rank_delta": "NEW",
-            "is_new_entry": true
-          }
-        ]
-      },
-      {
         "brand": "갓샵",
         "product_name": "요거 어때 미니 마법의 고민 해결책 [mini 인생 해답 소라고동 고민 정답 책 재밌는 신박한 선물]",
         "price": "7,900원",
         "character_ip": "일반/비IP 상품",
         "url": "https://gift.kakao.com/product/5096671",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
+        "rank_delta": 13,
+        "is_new_entry": false,
         "product_id": "5096671",
-        "rank": 40,
+        "rank": 27,
         "category": "팬시/문구/취미 (IP핵심)",
         "ranking_contexts": [
           {
             "category": "팬시/문구/취미 (IP핵심)",
-            "rank": 40,
+            "rank": 27,
+            "rank_delta": 13,
+            "is_new_entry": false
+          }
+        ]
+      },
+      {
+        "brand": "굴강",
+        "product_name": "자비가 고갈된 부처 불교 티셔츠 모음전(7종 택1)ㅣ오버핏 붓다 부처님 마니또 크리스마스 친구 응원 재미있는 웃긴 쓸모없는 쓸데없는 신박한 선물",
+        "price": "17,900원",
+        "character_ip": "일반/비IP 상품",
+        "url": "https://gift.kakao.com/product/14349445",
+        "rank_delta": 10,
+        "is_new_entry": false,
+        "product_id": "14349445",
+        "rank": 33,
+        "category": "팬시/문구/취미 (IP핵심)",
+        "ranking_contexts": [
+          {
+            "category": "팬시/문구/취미 (IP핵심)",
+            "rank": 33,
+            "rank_delta": 10,
+            "is_new_entry": false
+          }
+        ]
+      },
+      {
+        "brand": "소니엔젤",
+        "product_name": "애착인형/자세교정 훈바루즈 치이카와 (3종)",
+        "price": "39,000원",
+        "character_ip": "먼작귀/치이카와",
+        "url": "https://gift.kakao.com/product/13266932",
+        "rank_delta": "NEW",
+        "is_new_entry": true,
+        "product_id": "13266932",
+        "rank": 34,
+        "category": "팬시/문구/취미 (IP핵심)",
+        "ranking_contexts": [
+          {
+            "category": "팬시/문구/취미 (IP핵심)",
+            "rank": 34,
             "rank_delta": "NEW",
             "is_new_entry": true
           }
         ]
       },
       {
-        "brand": "필레오",
-        "product_name": "말랑말랑 먼작귀 치이카와 먼작귀 스트레스 볼 우사기 하치와레 인형 키링 [먼가작고귀여운 캐릭터 가르마 고양이 토끼]",
-        "price": "14,500원",
+        "brand": "먼작귀(팬시)",
+        "product_name": "[먼작귀] 노랑 사각 파우치 (치이카와, 하치와레, 우사기)",
+        "price": "11,900원",
         "character_ip": "먼작귀/치이카와",
-        "url": "https://gift.kakao.com/product/14489836",
+        "url": "https://gift.kakao.com/product/14503243",
         "rank_delta": "NEW",
         "is_new_entry": true,
-        "product_id": "14489836",
-        "rank": 42,
+        "product_id": "14503243",
+        "rank": 44,
         "category": "팬시/문구/취미 (IP핵심)",
         "ranking_contexts": [
           {
             "category": "팬시/문구/취미 (IP핵심)",
-            "rank": 42,
+            "rank": 44,
+            "rank_delta": "NEW",
+            "is_new_entry": true
+          }
+        ]
+      },
+      {
+        "brand": "삼공방",
+        "product_name": "[키캡 키링] 4구 명패 키캡톡 주문제작 승진 취업 개업 축하 선물",
+        "price": "20,000원",
+        "character_ip": "일반/비IP 상품",
+        "url": "https://gift.kakao.com/product/12831291",
+        "rank_delta": "NEW",
+        "is_new_entry": true,
+        "product_id": "12831291",
+        "rank": 46,
+        "category": "팬시/문구/취미 (IP핵심)",
+        "ranking_contexts": [
+          {
+            "category": "팬시/문구/취미 (IP핵심)",
+            "rank": 46,
             "rank_delta": "NEW",
             "is_new_entry": true
           }
@@ -668,54 +662,53 @@
   "침구/패브릭": {
     "analyzed_count": 50,
     "card_1_sov": {
-      "top_ip_share": "50.0%",
+      "top_ip_share": "52.0%",
       "top_ip_name": "먼작귀/치이카와",
-      "ip_product_count": 25,
+      "ip_product_count": 26,
       "total_count": 50
     },
     "card_2_price_and_usp": {
-      "avg_price": 26812,
+      "avg_price": 27462,
       "packaging_ratio": 0.0,
       "engraving_ratio": 0.0,
       "exclusive_ratio": 36.0,
       "price_tier_matrix": {
         "1만원 미만": {
-          "count": 2,
-          "share": 4.0,
-          "avg_price": 9250,
+          "count": 1,
+          "share": 2.0,
+          "avg_price": 8600,
           "top_brands": [
-            "아트조이",
-            "오셀픽(리빙)"
+            "아트조이"
           ]
         },
         "1만원대": {
           "count": 16,
           "share": 32.0,
-          "avg_price": 16068,
+          "avg_price": 16137,
           "top_brands": [
             "캐릭터침구",
             "가나디",
-            "미뇽맨션"
+            "루시아이(침구)"
           ]
         },
         "2만원대": {
-          "count": 18,
-          "share": 36.0,
-          "avg_price": 26388,
+          "count": 20,
+          "share": 40.0,
+          "avg_price": 26110,
           "top_brands": [
             "캐릭터침구",
             "가나디",
-            "안경만두"
+            "말랑필로우"
           ]
         },
         "3만원대": {
-          "count": 11,
-          "share": 22.0,
-          "avg_price": 35654,
+          "count": 9,
+          "share": 18.0,
+          "avg_price": 34922,
           "top_brands": [
             "캐릭터침구",
             "바나코(인테리어)",
-            "프렌즈리빙LC"
+            "잔망루피(굿즈)"
           ]
         },
         "4만원대": {
@@ -727,11 +720,12 @@
           ]
         },
         "5만원 이상": {
-          "count": 2,
-          "share": 4.0,
-          "avg_price": 77950,
+          "count": 3,
+          "share": 6.0,
+          "avg_price": 75966,
           "top_brands": [
             "캐릭터침구",
+            "프렌치럭셔리",
             "크라운구스"
           ]
         }
@@ -745,10 +739,10 @@
         "캐릭터/팬시-침구"
       ],
       "rising_keywords_top31_100": [
-        "캐릭터/팬시-침구",
-        "산리오(폼폼푸린), 산리오(기타/통합)",
         "가나디",
-        "먼작귀/치이카와"
+        "캐릭터/팬시-침구",
+        "기타 캐릭터/팬시",
+        "리락쿠마"
       ],
       "top_options": [
         "선물포장",
@@ -781,80 +775,80 @@
     },
     "card_4_rising_stars": [
       {
-        "brand": "프렌즈리빙LC",
-        "product_name": "생일자취집들이 [단독/예약배송] \"100cm 빅사이즈\" New 춘식이 대형 롱 바디필로우 인형 쿠션 모찌 베개 생일 친구 집들이 이사 선물",
-        "price": "35,900원",
-        "character_ip": "카카오프렌즈(춘식이)",
-        "url": "https://gift.kakao.com/product/11117749",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "11117749",
+        "brand": "말랑필로우",
+        "product_name": "나도 이제 멍집사 강아지 바디필로우 안고자는 긴 쿠션 베개 동물 모찌 롱 대형 애착 인형 꿀잠 이상한 선물 귀여운 쓸데없는 쓸모없는 신박한",
+        "price": "21,400원",
+        "character_ip": "기타 캐릭터/팬시",
+        "url": "https://gift.kakao.com/product/11539740",
+        "rank_delta": 11,
+        "is_new_entry": false,
+        "product_id": "11539740",
         "rank": 12,
         "category": "침구/패브릭",
         "ranking_contexts": [
           {
             "category": "침구/패브릭",
             "rank": 12,
-            "rank_delta": "NEW",
-            "is_new_entry": true
-          }
-        ]
-      },
-      {
-        "brand": "쉬즈홈",
-        "product_name": "\"집들이선물\" 집순이 맞춤! 슬리브/메이트 등받이 삼각쿠션 필로우 베개 등쿠션 (대형) 22종",
-        "price": "28,900원",
-        "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/1242861",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "1242861",
-        "rank": 17,
-        "category": "침구/패브릭",
-        "ranking_contexts": [
-          {
-            "category": "침구/패브릭",
-            "rank": 17,
-            "rank_delta": "NEW",
-            "is_new_entry": true
-          }
-        ]
-      },
-      {
-        "brand": "잔망루피(굿즈)",
-        "product_name": "집돌이 집순이 선물 [단독] 뤂덕템 끝판왕! 잔망루피 롱 바디필로우",
-        "price": "34,900원",
-        "character_ip": "잔망루피",
-        "url": "https://gift.kakao.com/product/7322097",
-        "rank_delta": 26,
-        "is_new_entry": false,
-        "product_id": "7322097",
-        "rank": 18,
-        "category": "침구/패브릭",
-        "ranking_contexts": [
-          {
-            "category": "침구/패브릭",
-            "rank": 18,
-            "rank_delta": 26,
+            "rank_delta": 11,
             "is_new_entry": false
           }
         ]
       },
       {
         "brand": "캐릭터침구",
-        "product_name": "\"생일/집들이선물\" 먼작귀 쿨쿨시리즈세트 차렵이불 베개커버 먼지없는 부드러운 포근한 알러지케어 환절기 캐릭터 침구",
-        "price": "58,900원",
-        "character_ip": "먼작귀/치이카와",
-        "url": "https://gift.kakao.com/product/9225420",
-        "rank_delta": 21,
+        "product_name": "[단독]\"안아주라구스\" 애착 구스 오리인형 바디필로우 130cm+키링 증정",
+        "price": "13,900원",
+        "character_ip": "캐릭터/팬시-침구",
+        "url": "https://gift.kakao.com/product/3833938",
+        "rank_delta": 18,
         "is_new_entry": false,
-        "product_id": "9225420",
-        "rank": 25,
+        "product_id": "3833938",
+        "rank": 17,
         "category": "침구/패브릭",
         "ranking_contexts": [
           {
             "category": "침구/패브릭",
-            "rank": 25,
+            "rank": 17,
+            "rank_delta": 18,
+            "is_new_entry": false
+          }
+        ]
+      },
+      {
+        "brand": "데이니즈",
+        "product_name": "[집들이 선물,출산 선물,귀여운 선물]헬로키티 바디필로우 모찌촉감 베개,쿠션",
+        "price": "39,000원",
+        "character_ip": "산리오(헬로키티)",
+        "url": "https://gift.kakao.com/product/9191293",
+        "rank_delta": 16,
+        "is_new_entry": false,
+        "product_id": "9191293",
+        "rank": 23,
+        "category": "침구/패브릭",
+        "ranking_contexts": [
+          {
+            "category": "침구/패브릭",
+            "rank": 23,
+            "rank_delta": 16,
+            "is_new_entry": false
+          }
+        ]
+      },
+      {
+        "brand": "프렌즈인형/피규어",
+        "product_name": "BEST [단독] \"메가급 귀여움\" 대형 바디필로우_춘식이/리틀라이언/리틀어피치",
+        "price": "29,900원",
+        "character_ip": "카카오프렌즈(춘식이), 카카오프렌즈(라이언), 카카오프렌즈(어피치)",
+        "url": "https://gift.kakao.com/product/7025298",
+        "rank_delta": 21,
+        "is_new_entry": false,
+        "product_id": "7025298",
+        "rank": 26,
+        "category": "침구/패브릭",
+        "ranking_contexts": [
+          {
+            "category": "침구/패브릭",
+            "rank": 26,
             "rank_delta": 21,
             "is_new_entry": false
           }
@@ -862,21 +856,21 @@
       },
       {
         "brand": "프렌즈리빙LC",
-        "product_name": "\"64cm 포근~\"춘식이 롱 바디필로우 놀아줘요 대형 인형 쿠션 모찌 베개 집들이 이사 자취 생일 수능 응원 선물",
-        "price": "24,900원",
+        "product_name": "[단독] \"볼록한 배가 귀여운\" New 춘식이 배빵빵 모찌 바디필로우 80cm",
+        "price": "29,800원",
         "character_ip": "카카오프렌즈(춘식이)",
-        "url": "https://gift.kakao.com/product/11440907",
-        "rank_delta": 12,
-        "is_new_entry": false,
-        "product_id": "11440907",
-        "rank": 29,
+        "url": "https://gift.kakao.com/product/7025670",
+        "rank_delta": "NEW",
+        "is_new_entry": true,
+        "product_id": "7025670",
+        "rank": 27,
         "category": "침구/패브릭",
         "ranking_contexts": [
           {
             "category": "침구/패브릭",
-            "rank": 29,
-            "rank_delta": 12,
-            "is_new_entry": false
+            "rank": 27,
+            "rank_delta": "NEW",
+            "is_new_entry": true
           }
         ]
       }
@@ -885,16 +879,16 @@
   "주방/식기": {
     "analyzed_count": 50,
     "card_1_sov": {
-      "top_ip_share": "8.0%",
-      "top_ip_name": "산리오(헬로키티)",
-      "ip_product_count": 4,
+      "top_ip_share": "12.0%",
+      "top_ip_name": "먼작귀/치이카와",
+      "ip_product_count": 6,
       "total_count": 50
     },
     "card_2_price_and_usp": {
-      "avg_price": 36543,
+      "avg_price": 37065,
       "packaging_ratio": 14.0,
       "engraving_ratio": 2.0,
-      "exclusive_ratio": 66.0,
+      "exclusive_ratio": 64.0,
       "price_tier_matrix": {
         "1만원 미만": {
           "count": 2,
@@ -915,9 +909,9 @@
           ]
         },
         "2만원대": {
-          "count": 7,
-          "share": 14.0,
-          "avg_price": 25078,
+          "count": 8,
+          "share": 16.0,
+          "avg_price": 24943,
           "top_brands": [
             "캐릭터주방",
             "타블도트",
@@ -925,19 +919,19 @@
           ]
         },
         "3만원대": {
-          "count": 20,
-          "share": 40.0,
-          "avg_price": 35427,
+          "count": 17,
+          "share": 34.0,
+          "avg_price": 35508,
           "top_brands": [
             "스탠리",
-            "스타벅스(공식스토어)",
-            "레고트"
+            "레고트",
+            "앨리건트테이블"
           ]
         },
         "4만원대": {
-          "count": 9,
-          "share": 18.0,
-          "avg_price": 44638,
+          "count": 10,
+          "share": 20.0,
+          "avg_price": 45075,
           "top_brands": [
             "스탠리",
             "블루보틀",
@@ -945,13 +939,13 @@
           ]
         },
         "5만원 이상": {
-          "count": 8,
-          "share": 16.0,
-          "avg_price": 57262,
+          "count": 9,
+          "share": 18.0,
+          "avg_price": 57344,
           "top_brands": [
             "빌레로이앤보흐",
-            "스탠리",
-            "센느파리"
+            "웨지우드",
+            "스탠리"
           ]
         }
       }
@@ -964,7 +958,8 @@
       ],
       "rising_keywords_top31_100": [
         "먼작귀/치이카와",
-        "캐릭터/팬시-주방"
+        "캐릭터/팬시-주방",
+        "산리오(헬로키티), 산리오(기타/통합)"
       ],
       "top_options": [
         "선물포장",
@@ -997,101 +992,101 @@
     },
     "card_4_rising_stars": [
       {
-        "brand": "스타벅스(공식스토어)",
-        "product_name": "\"민트 리유저블 백 증정\" SS 콩코드 사이렌 화이트 텀블러 591ml +에코텀블러음료쿠폰(카톡발송)",
-        "price": "30,800원",
+        "brand": "스탠리",
+        "product_name": "[스탠리공식유통사] 퀜처 프로투어 플립 스트로 텀블러 591ml",
+        "price": "38,400원",
         "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/2244072",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "2244072",
-        "rank": 19,
-        "category": "주방/식기",
-        "ranking_contexts": [
-          {
-            "category": "주방/식기",
-            "rank": 19,
-            "rank_delta": "NEW",
-            "is_new_entry": true
-          }
-        ]
-      },
-      {
-        "brand": "데일리라이크 (키친)",
-        "product_name": "크리스마스선물 [단독] HAPPY HOLIDAY 크리스마스 미니 플레이트 4P 세트 (+사은품 증정) 연말선물 홈파티 소스볼 앞접시 미니접시",
-        "price": "22,400원",
-        "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/12527559",
-        "rank_delta": 26,
+        "url": "https://gift.kakao.com/product/11801920",
+        "rank_delta": 13,
         "is_new_entry": false,
-        "product_id": "12527559",
+        "product_id": "11801920",
         "rank": 21,
         "category": "주방/식기",
         "ranking_contexts": [
           {
             "category": "주방/식기",
             "rank": 21,
-            "rank_delta": 26,
+            "rank_delta": 13,
             "is_new_entry": false
           }
         ]
       },
       {
-        "brand": "광주요",
-        "product_name": "[단독 컬러] 광주요 캐주얼라인 소리잔 2P (술잔/막걸리잔/디저트볼/고블렛잔)",
-        "price": "35,000원",
+        "brand": "맥파이앤타이거(리빙)",
+        "product_name": "[보자기포장] 티머그 & 논카페인 잎차 선물세트 (쑥차,헛개열매차,호박차 택1)",
+        "price": "43,650원",
         "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/1186213",
-        "rank_delta": 12,
+        "url": "https://gift.kakao.com/product/7039052",
+        "rank_delta": 15,
         "is_new_entry": false,
-        "product_id": "1186213",
-        "rank": 26,
+        "product_id": "7039052",
+        "rank": 22,
         "category": "주방/식기",
         "ranking_contexts": [
           {
             "category": "주방/식기",
-            "rank": 26,
-            "rank_delta": 12,
+            "rank": 22,
+            "rank_delta": 15,
             "is_new_entry": false
           }
         ]
       },
       {
-        "brand": "스타벅스(공식스토어)",
-        "product_name": "시그니처 사이렌 머그 355ml 2P (4종 택 1) (집들이/결혼/자취선물)",
-        "price": "34,200원",
+        "brand": "빌레로이앤보흐",
+        "product_name": "크리스마스 토이딜라이트 샐러드접시24cm 선물세트 (3종1택)",
+        "price": "52,000원",
         "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/11467014",
-        "rank_delta": "NEW",
-        "is_new_entry": true,
-        "product_id": "11467014",
-        "rank": 31,
+        "url": "https://gift.kakao.com/product/8080929",
+        "rank_delta": 13,
+        "is_new_entry": false,
+        "product_id": "8080929",
+        "rank": 32,
         "category": "주방/식기",
         "ranking_contexts": [
           {
             "category": "주방/식기",
-            "rank": 31,
-            "rank_delta": "NEW",
-            "is_new_entry": true
+            "rank": 32,
+            "rank_delta": 13,
+            "is_new_entry": false
           }
         ]
       },
       {
-        "brand": "스탠리",
-        "product_name": "[스탠리공식유통사] 퀜처 프로투어 플립 스트로 텀블러 591ml",
-        "price": "38,400원",
-        "character_ip": "일반/비IP 상품",
-        "url": "https://gift.kakao.com/product/11801920",
-        "rank_delta": 16,
+        "brand": "캐릭터주방",
+        "product_name": "\"1인 라면 그릇 선물 추천\" 담곰이 면기 세트 (스푼 포함 구성)",
+        "price": "15,800원",
+        "character_ip": "캐릭터/팬시-주방",
+        "url": "https://gift.kakao.com/product/10468609",
+        "rank_delta": 11,
         "is_new_entry": false,
-        "product_id": "11801920",
-        "rank": 34,
+        "product_id": "10468609",
+        "rank": 33,
         "category": "주방/식기",
         "ranking_contexts": [
           {
             "category": "주방/식기",
-            "rank": 34,
-            "rank_delta": 16,
+            "rank": 33,
+            "rank_delta": 11,
+            "is_new_entry": false
+          }
+        ]
+      },
+      {
+        "brand": "데이즈룸",
+        "product_name": "센스 있는 선물 [개별박스] 도요사사키 미스트 사케잔 3type 선물세트 집들이선물 포그 반투명 술잔 유리컵",
+        "price": "22,900원",
+        "character_ip": "일반/비IP 상품",
+        "url": "https://gift.kakao.com/product/12591760",
+        "rank_delta": 11,
+        "is_new_entry": false,
+        "product_id": "12591760",
+        "rank": 35,
+        "category": "주방/식기",
+        "ranking_contexts": [
+          {
+            "category": "주방/식기",
+            "rank": 35,
+            "rank_delta": 11,
             "is_new_entry": false
           }
         ]
