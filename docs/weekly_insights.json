@@ -1,22 +1,27 @@
 {
   "period_days": 7,
   "observed_days": 6,
-  "start_date": "20261217",
-  "end_date": "20261223",
-  "period_label": "최근 7일 (20261217 ~ 20261223) · 수집 6일",
+  "start_date": "20261218",
+  "end_date": "20261224",
+  "period_label": "최근 7일 (20261218 ~ 20261224) · 수집 6일",
   "categories": {
     "전체": {
       "total_records": 2100,
       "top_ips": [
         {
           "ip_name": "가나디",
-          "count": 239,
-          "share": "11.4%"
+          "count": 237,
+          "share": "11.3%"
         },
         {
           "ip_name": "먼작귀/치이카와",
-          "count": 183,
-          "share": "8.7%"
+          "count": 175,
+          "share": "8.3%"
+        },
+        {
+          "ip_name": "카카오프렌즈(춘식이)",
+          "count": 71,
+          "share": "3.4%"
         },
         {
           "ip_name": "산리오(헬로키티)",
@@ -24,33 +29,28 @@
           "share": "3.3%"
         },
         {
-          "ip_name": "카카오프렌즈(춘식이)",
-          "count": 68,
-          "share": "3.2%"
-        },
-        {
           "ip_name": "산리오(기타/통합)",
-          "count": 49,
-          "share": "2.3%"
+          "count": 47,
+          "share": "2.2%"
         },
         {
           "ip_name": "리락쿠마",
-          "count": 40,
-          "share": "1.9%"
+          "count": 37,
+          "share": "1.8%"
         },
         {
           "ip_name": "카카오프렌즈(기타/통합)",
-          "count": 24,
-          "share": "1.1%"
+          "count": 26,
+          "share": "1.2%"
         },
         {
           "ip_name": "카카오프렌즈(라이언)",
-          "count": 24,
-          "share": "1.1%"
+          "count": 25,
+          "share": "1.2%"
         },
         {
           "ip_name": "카카오프렌즈(어피치)",
-          "count": 18,
+          "count": 19,
           "share": "0.9%"
         },
         {
@@ -105,10 +105,10 @@
         "comparison": {
           "status": "available",
           "period_days": 7,
-          "current_start_date": "20261217",
-          "current_end_date": "20261223",
-          "start_date": "20261210",
-          "end_date": "20261216",
+          "current_start_date": "20261218",
+          "current_end_date": "20261224",
+          "start_date": "20261211",
+          "end_date": "20261217",
           "current_observed_days": 6,
           "observed_days": 6,
           "minimum_observed_days": 4,
@@ -135,22 +135,22 @@
           "growth_threshold_percent": 10,
           "score_method": "카테고리별 공통 수집 범위 N에서 (N+1-순위)를 합산하고 해당 카테고리 수집일 수로 나눈 뒤 합계",
           "score_unit": "수집일당 평균 순위 가중 점수",
-          "note": "최근 7일 (20261217~20261223, 수집 6일) / 직전 7일 (20261210~20261216, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
+          "note": "최근 7일 (20261218~20261224, 수집 6일) / 직전 7일 (20261211~20261217, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
         },
         "rising_ips": [
           {
             "ip_name": "산리오(헬로키티)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 650.0,
-            "prev_score": 511.2,
-            "score_delta": 138.8,
-            "growth_rate": "+27.2%",
+            "curr_score": 633.3,
+            "prev_score": 509.7,
+            "score_delta": 123.7,
+            "growth_rate": "+24.3%",
             "count": 69,
-            "prev_count": 57,
+            "prev_count": 55,
             "appearance_days": 6,
             "prev_appearance_days": 6,
-            "unique_products_count": 10,
+            "unique_products_count": 11,
             "top10_count": 10,
             "evidence_period": "current",
             "evidence_products": [
@@ -166,7 +166,7 @@
                 "product_id": "945159",
                 "best_rank": 14,
                 "appearance_days": 6,
-                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티 + 크리스마스 카드 1장 증정",
+                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티",
                 "brand": "캐릭터침구",
                 "price": "30,000원"
               },
@@ -184,22 +184,22 @@
             "ip_name": "카카오프렌즈(춘식이)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 564.2,
-            "prev_score": 484.0,
-            "score_delta": 80.2,
-            "growth_rate": "+16.6%",
-            "count": 68,
-            "prev_count": 57,
+            "curr_score": 587.8,
+            "prev_score": 488.3,
+            "score_delta": 99.5,
+            "growth_rate": "+20.4%",
+            "count": 71,
+            "prev_count": 60,
             "appearance_days": 6,
             "prev_appearance_days": 6,
-            "unique_products_count": 13,
+            "unique_products_count": 14,
             "top10_count": 3,
             "evidence_period": "current",
             "evidence_products": [
               {
                 "product_id": "14775958",
                 "best_rank": 1,
-                "appearance_days": 3,
+                "appearance_days": 4,
                 "product_name": "[단독] \"무자기와 춘식이의 특별한 만남\" 무자기X카카오프렌즈 춘식이 김그릇&종지 세트_춘식이",
                 "brand": "프렌즈리빙",
                 "price": "29,900원"
@@ -223,44 +223,36 @@
             ]
           },
           {
-            "ip_name": "산리오(기타/통합)",
+            "ip_name": "짱구",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 338.3,
-            "prev_score": 271.2,
-            "score_delta": 67.2,
-            "growth_rate": "+24.8%",
-            "count": 49,
-            "prev_count": 35,
+            "curr_score": 77.8,
+            "prev_score": 16.8,
+            "score_delta": 61.0,
+            "growth_rate": "+362.4%",
+            "count": 9,
+            "prev_count": 7,
             "appearance_days": 6,
-            "prev_appearance_days": 6,
-            "unique_products_count": 11,
+            "prev_appearance_days": 5,
+            "unique_products_count": 2,
             "top10_count": 0,
             "evidence_period": "current",
             "evidence_products": [
               {
-                "product_id": "945159",
-                "best_rank": 14,
-                "appearance_days": 6,
-                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티 + 크리스마스 카드 1장 증정",
-                "brand": "캐릭터침구",
-                "price": "30,000원"
+                "product_id": "11942947",
+                "best_rank": 31,
+                "appearance_days": 4,
+                "product_name": "감기걸린 친구 선물 맹구 콧물 휴지 케이스 물 티슈 케이스 커버 (두루마리/물티슈 겸용)",
+                "brand": "짱구(생활)",
+                "price": "19,900원"
               },
               {
-                "product_id": "14692922",
-                "best_rank": 14,
-                "appearance_days": 3,
-                "product_name": "국내생산/방꾸미기 산리오 우사하나 패치워크 침구세트(차렵이불+베개커버)",
-                "brand": "캐릭터침구",
-                "price": "94,000원"
-              },
-              {
-                "product_id": "10626781",
-                "best_rank": 27,
-                "appearance_days": 6,
-                "product_name": "자취/집들이선물 보퀴진 산리오 헬로키티 빈티지 1인식기 머그컵 집들이 홈카페 세트",
-                "brand": "보퀴진",
-                "price": "25,900원"
+                "product_id": "12286765",
+                "best_rank": 102,
+                "appearance_days": 5,
+                "product_name": "친구/조카 선물! 짱구 흰둥이 배빵빵 무드등 인테리어 조명 무선 수유등 집들이 생일 친구 선물용",
+                "brand": "짱구(조명)",
+                "price": "9,900원"
               }
             ]
           },
@@ -268,12 +260,12 @@
             "ip_name": "카카오프렌즈(라이언)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 246.2,
-            "prev_score": 192.8,
-            "score_delta": 53.3,
-            "growth_rate": "+27.7%",
-            "count": 24,
-            "prev_count": 20,
+            "curr_score": 252.7,
+            "prev_score": 205.7,
+            "score_delta": 47.0,
+            "growth_rate": "+22.9%",
+            "count": 25,
+            "prev_count": 22,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 3,
@@ -298,7 +290,7 @@
               },
               {
                 "product_id": "10383477",
-                "best_rank": 49,
+                "best_rank": 44,
                 "appearance_days": 6,
                 "product_name": "[새차선물/첫차선물] \"상쾌한 향기가 솔솔\" 톰과 제리X카카오프렌즈 차량방향제_라이언&춘식이",
                 "brand": "프렌즈리빙",
@@ -307,15 +299,41 @@
             ]
           },
           {
+            "ip_name": "스누피/피너츠",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 137.7,
+            "prev_score": 91.8,
+            "score_delta": 45.8,
+            "growth_rate": "+49.9%",
+            "count": 12,
+            "prev_count": 12,
+            "appearance_days": 6,
+            "prev_appearance_days": 6,
+            "unique_products_count": 1,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "10998208",
+                "best_rank": 18,
+                "appearance_days": 6,
+                "product_name": "연말 크리스마스 스누피 세라믹 접시 4종 선물세트 (집들이 이사 자취 생일 축하 임신 선물 직장 동료 접시 그릇 세트 여자친구 집순이 귀여운)",
+                "brand": "다다랜드",
+                "price": "18,990원"
+              }
+            ]
+          },
+          {
             "ip_name": "카카오프렌즈(어피치)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 103.0,
-            "prev_score": 53.7,
-            "score_delta": 49.3,
-            "growth_rate": "+91.9%",
-            "count": 18,
-            "prev_count": 13,
+            "curr_score": 106.2,
+            "prev_score": 66.7,
+            "score_delta": 39.5,
+            "growth_rate": "+59.2%",
+            "count": 19,
+            "prev_count": 15,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 2,
@@ -344,12 +362,12 @@
             "ip_name": "산리오(쿠로미)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 113.0,
-            "prev_score": 70.3,
-            "score_delta": 42.7,
-            "growth_rate": "+60.7%",
+            "curr_score": 113.7,
+            "prev_score": 75.2,
+            "score_delta": 38.5,
+            "growth_rate": "+51.2%",
             "count": 9,
-            "prev_count": 10,
+            "prev_count": 9,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 2,
@@ -375,100 +393,14 @@
             ]
           },
           {
-            "ip_name": "스누피/피너츠",
-            "momentum_type": "RISING",
-            "momentum_badge": "상승",
-            "curr_score": 132.2,
-            "prev_score": 95.5,
-            "score_delta": 36.7,
-            "growth_rate": "+38.4%",
-            "count": 12,
-            "prev_count": 12,
-            "appearance_days": 6,
-            "prev_appearance_days": 6,
-            "unique_products_count": 1,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "10998208",
-                "best_rank": 18,
-                "appearance_days": 6,
-                "product_name": "연말 크리스마스 스누피 세라믹 접시 4종 선물세트 (집들이 이사 자취 생일 축하 임신 선물 직장 동료 접시 그릇 세트 여자친구 집순이 귀여운)",
-                "brand": "다다랜드",
-                "price": "18,990원"
-              }
-            ]
-          },
-          {
-            "ip_name": "짱구",
-            "momentum_type": "RISING",
-            "momentum_badge": "상승",
-            "curr_score": 60.2,
-            "prev_score": 25.7,
-            "score_delta": 34.5,
-            "growth_rate": "+134.4%",
-            "count": 7,
-            "prev_count": 9,
-            "appearance_days": 5,
-            "prev_appearance_days": 6,
-            "unique_products_count": 2,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "11942947",
-                "best_rank": 31,
-                "appearance_days": 3,
-                "product_name": "감기걸린 친구 선물 맹구 콧물 휴지 케이스 물 티슈 케이스 커버 (두루마리/물티슈 겸용)",
-                "brand": "짱구(생활)",
-                "price": "19,900원"
-              },
-              {
-                "product_id": "12286765",
-                "best_rank": 115,
-                "appearance_days": 4,
-                "product_name": "친구/조카 선물! 짱구 흰둥이 배빵빵 무드등 인테리어 조명 무선 수유등 집들이 생일 친구 선물용",
-                "brand": "짱구(조명)",
-                "price": "9,900원"
-              }
-            ]
-          },
-          {
-            "ip_name": "실바니안패밀리",
-            "momentum_type": "RISING",
-            "momentum_badge": "상승",
-            "curr_score": 29.8,
-            "prev_score": 2.7,
-            "score_delta": 27.2,
-            "growth_rate": "+1018.8%",
-            "count": 9,
-            "prev_count": 2,
-            "appearance_days": 5,
-            "prev_appearance_days": 1,
-            "unique_products_count": 1,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "13261774",
-                "best_rank": 29,
-                "appearance_days": 5,
-                "product_name": "5872-실바니안 블라인드백 15차(아기 숲속요정)",
-                "brand": "실바니안",
-                "price": "13,800원"
-              }
-            ]
-          },
-          {
             "ip_name": "잔망루피",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 63.5,
-            "prev_score": 37.8,
-            "score_delta": 25.7,
-            "growth_rate": "+67.8%",
-            "count": 10,
+            "curr_score": 71.7,
+            "prev_score": 36.3,
+            "score_delta": 35.3,
+            "growth_rate": "+97.2%",
+            "count": 11,
             "prev_count": 9,
             "appearance_days": 6,
             "prev_appearance_days": 6,
@@ -485,6 +417,58 @@
                 "price": "33,900원"
               }
             ]
+          },
+          {
+            "ip_name": "실바니안패밀리",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 26.8,
+            "prev_score": 8.3,
+            "score_delta": 18.5,
+            "growth_rate": "+222.0%",
+            "count": 8,
+            "prev_count": 4,
+            "appearance_days": 5,
+            "prev_appearance_days": 2,
+            "unique_products_count": 1,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "13261774",
+                "best_rank": 29,
+                "appearance_days": 5,
+                "product_name": "5872-실바니안 블라인드백 15차(아기 숲속요정)",
+                "brand": "실바니안",
+                "price": "13,800원"
+              }
+            ]
+          },
+          {
+            "ip_name": "카카오프렌즈(죠르디)",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 62.7,
+            "prev_score": 46.2,
+            "score_delta": 16.5,
+            "growth_rate": "+35.7%",
+            "count": 11,
+            "prev_count": 10,
+            "appearance_days": 6,
+            "prev_appearance_days": 6,
+            "unique_products_count": 1,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "11566569",
+                "best_rank": 19,
+                "appearance_days": 6,
+                "product_name": "[단독] \"행운과 평안을 기원한다냥\" 액막이 명태_그레이춘식이/춘식이/라이언/어피치/죠르디 (+고체방향제/자석고리 포함)",
+                "brand": "프렌즈인형/피규어",
+                "price": "20,000원"
+              }
+            ]
           }
         ],
         "new_entry_ips": [],
@@ -493,12 +477,12 @@
             "ip_name": "가나디",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 2793.7,
-            "prev_score": 2565.2,
-            "score_delta": 228.5,
-            "growth_rate": "+8.9%",
-            "count": 239,
-            "prev_count": 224,
+            "curr_score": 2757.8,
+            "prev_score": 2604.0,
+            "score_delta": 153.8,
+            "growth_rate": "+5.9%",
+            "count": 237,
+            "prev_count": 225,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 31,
@@ -535,11 +519,11 @@
             "ip_name": "카카오프렌즈(기타/통합)",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 394.3,
-            "prev_score": 398.5,
-            "score_delta": -4.2,
-            "growth_rate": "-1.0%",
-            "count": 24,
+            "curr_score": 416.0,
+            "prev_score": 391.5,
+            "score_delta": 24.5,
+            "growth_rate": "+6.3%",
+            "count": 26,
             "prev_count": 25,
             "appearance_days": 6,
             "prev_appearance_days": 6,
@@ -550,7 +534,7 @@
               {
                 "product_id": "14775958",
                 "best_rank": 1,
-                "appearance_days": 3,
+                "appearance_days": 4,
                 "product_name": "[단독] \"무자기와 춘식이의 특별한 만남\" 무자기X카카오프렌즈 춘식이 김그릇&종지 세트_춘식이",
                 "brand": "프렌즈리빙",
                 "price": "29,900원"
@@ -565,7 +549,7 @@
               },
               {
                 "product_id": "10383477",
-                "best_rank": 49,
+                "best_rank": 44,
                 "appearance_days": 6,
                 "product_name": "[새차선물/첫차선물] \"상쾌한 향기가 솔솔\" 톰과 제리X카카오프렌즈 차량방향제_라이언&춘식이",
                 "brand": "프렌즈리빙",
@@ -574,13 +558,55 @@
             ]
           },
           {
+            "ip_name": "산리오(기타/통합)",
+            "momentum_type": "STABLE",
+            "momentum_badge": "안정적 강세",
+            "curr_score": 316.2,
+            "prev_score": 294.5,
+            "score_delta": 21.7,
+            "growth_rate": "+7.4%",
+            "count": 47,
+            "prev_count": 37,
+            "appearance_days": 6,
+            "prev_appearance_days": 6,
+            "unique_products_count": 10,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "945159",
+                "best_rank": 14,
+                "appearance_days": 6,
+                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티",
+                "brand": "캐릭터침구",
+                "price": "30,000원"
+              },
+              {
+                "product_id": "14692922",
+                "best_rank": 22,
+                "appearance_days": 2,
+                "product_name": "국내생산/방꾸미기 산리오 우사하나 패치워크 침구세트(차렵이불+베개커버)",
+                "brand": "캐릭터침구",
+                "price": "94,000원"
+              },
+              {
+                "product_id": "10626781",
+                "best_rank": 27,
+                "appearance_days": 6,
+                "product_name": "자취/집들이선물 보퀴진 산리오 헬로키티 빈티지 1인식기 머그컵 집들이 홈카페 세트",
+                "brand": "보퀴진",
+                "price": "25,900원"
+              }
+            ]
+          },
+          {
             "ip_name": "톰과제리",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 143.2,
-            "prev_score": 135.8,
-            "score_delta": 7.3,
-            "growth_rate": "+5.4%",
+            "curr_score": 146.5,
+            "prev_score": 135.7,
+            "score_delta": 10.8,
+            "growth_rate": "+8.0%",
             "count": 6,
             "prev_count": 6,
             "appearance_days": 6,
@@ -591,7 +617,7 @@
             "evidence_products": [
               {
                 "product_id": "10383477",
-                "best_rank": 49,
+                "best_rank": 44,
                 "appearance_days": 6,
                 "product_name": "[새차선물/첫차선물] \"상쾌한 향기가 솔솔\" 톰과 제리X카카오프렌즈 차량방향제_라이언&춘식이",
                 "brand": "프렌즈리빙",
@@ -605,16 +631,16 @@
             "ip_name": "먼작귀/치이카와",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 2208.5,
-            "prev_score": 2793.2,
-            "score_delta": -584.7,
-            "growth_rate": "-20.9%",
-            "count": 183,
-            "prev_count": 232,
+            "curr_score": 2145.0,
+            "prev_score": 2713.7,
+            "score_delta": -568.7,
+            "growth_rate": "-21.0%",
+            "count": 175,
+            "prev_count": 231,
             "appearance_days": 6,
             "prev_appearance_days": 6,
-            "unique_products_count": 27,
-            "top10_count": 60,
+            "unique_products_count": 26,
+            "top10_count": 58,
             "evidence_period": "current",
             "evidence_products": [
               {
@@ -636,7 +662,7 @@
               {
                 "product_id": "14465253",
                 "best_rank": 4,
-                "appearance_days": 6,
+                "appearance_days": 5,
                 "product_name": "(12월말 재입고) 먼작귀 스트레스볼 키링 3종 치이카와 가르마 하치와레 우사기 토끼",
                 "brand": "먼작귀(팬시)",
                 "price": "12,000원"
@@ -644,13 +670,55 @@
             ]
           },
           {
+            "ip_name": "리락쿠마",
+            "momentum_type": "FALLING",
+            "momentum_badge": "하락",
+            "curr_score": 401.5,
+            "prev_score": 499.7,
+            "score_delta": -98.2,
+            "growth_rate": "-19.6%",
+            "count": 37,
+            "prev_count": 46,
+            "appearance_days": 6,
+            "prev_appearance_days": 6,
+            "unique_products_count": 7,
+            "top10_count": 6,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "13772143",
+                "best_rank": 3,
+                "appearance_days": 6,
+                "product_name": "'NEW'[단독] 리락쿠마 페이스 머그 텀블러 360ml 보온 보냉 캐릭터 생일 응원 학생 직장인 따뜻한 겨울 연말 크리스마스",
+                "brand": "캐릭터주방",
+                "price": "22,000원"
+              },
+              {
+                "product_id": "13838069",
+                "best_rank": 16,
+                "appearance_days": 6,
+                "product_name": "리락쿠마 조리개 파우치 4종",
+                "brand": "인형",
+                "price": "8,800원"
+              },
+              {
+                "product_id": "13216407",
+                "best_rank": 19,
+                "appearance_days": 6,
+                "product_name": "알러지케어원단 리락쿠마 페이스꿀잠베개커버 4종옵션 택1 캐릭터 침구 베개커버 국내산 베개솜증정 세트 생일 집들이 자취 선물",
+                "brand": "캐릭터침구",
+                "price": "15,900원"
+              }
+            ]
+          },
+          {
             "ip_name": "몬치치",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 49.0,
-            "prev_score": 105.2,
-            "score_delta": -56.2,
-            "growth_rate": "-53.4%",
+            "curr_score": 45.3,
+            "prev_score": 101.0,
+            "score_delta": -55.7,
+            "growth_rate": "-55.1%",
             "count": 11,
             "prev_count": 15,
             "appearance_days": 5,
@@ -668,88 +736,20 @@
                 "price": "22,900원"
               },
               {
-                "product_id": "14439923",
-                "best_rank": 30,
-                "appearance_days": 1,
-                "product_name": "몬치치 2027 A4 탁상 캘린더 달력 (데스크 책상 새해 신년 선물 플랜 월간 날짜 데스크 친구 가족 응원 캐릭터)",
-                "brand": "캐릭터팬시",
-                "price": "8,900원"
-              },
-              {
                 "product_id": "14547005",
-                "best_rank": 47,
-                "appearance_days": 1,
+                "best_rank": 35,
+                "appearance_days": 2,
                 "product_name": "생일/집들이 선물 몬치치 순면 사각바디필로우 2종 중 택1 숙면 꿀잠 쿠션",
                 "brand": "캐릭터침구",
                 "price": "25,000원"
-              }
-            ]
-          },
-          {
-            "ip_name": "리락쿠마",
-            "momentum_type": "FALLING",
-            "momentum_badge": "하락",
-            "curr_score": 415.2,
-            "prev_score": 466.7,
-            "score_delta": -51.5,
-            "growth_rate": "-11.0%",
-            "count": 40,
-            "prev_count": 43,
-            "appearance_days": 6,
-            "prev_appearance_days": 6,
-            "unique_products_count": 7,
-            "top10_count": 7,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "13772143",
-                "best_rank": 1,
-                "appearance_days": 6,
-                "product_name": "'NEW'[단독] 리락쿠마 페이스 머그 텀블러 360ml 보온 보냉 캐릭터 생일 응원 학생 직장인 따뜻한 겨울 연말 크리스마스",
-                "brand": "캐릭터주방",
-                "price": "22,000원"
               },
               {
-                "product_id": "13838069",
-                "best_rank": 15,
-                "appearance_days": 6,
-                "product_name": "리락쿠마 조리개 파우치 4종",
-                "brand": "인형",
-                "price": "8,800원"
-              },
-              {
-                "product_id": "13216407",
-                "best_rank": 18,
-                "appearance_days": 6,
-                "product_name": "알러지케어원단 리락쿠마 페이스꿀잠베개커버 4종옵션 택1 캐릭터 침구 베개커버 국내산 베개솜증정 세트 생일 집들이 자취 선물",
-                "brand": "캐릭터침구",
-                "price": "15,900원"
-              }
-            ]
-          },
-          {
-            "ip_name": "빵빵이",
-            "momentum_type": "FALLING",
-            "momentum_badge": "하락",
-            "curr_score": 9.5,
-            "prev_score": 22.5,
-            "score_delta": -13.0,
-            "growth_rate": "-57.8%",
-            "count": 5,
-            "prev_count": 6,
-            "appearance_days": 5,
-            "prev_appearance_days": 5,
-            "unique_products_count": 1,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "12617143",
-                "best_rank": 36,
-                "appearance_days": 5,
-                "product_name": "연말엔 쓸없선 테토남 빵빵이 팔베개 쿠션 ㅣ 숙면 꿀잠 불면 마니또 여자친구 웃긴 침구 쓸데없는 자취 바디필로우 인형 쓸모없는 신박한 선물",
-                "brand": "굴강",
-                "price": "17,900원"
+                "product_id": "14256350",
+                "best_rank": 179,
+                "appearance_days": 1,
+                "product_name": "몬치치 모니터 방향제",
+                "brand": "로이체(인테리어)",
+                "price": "29,900원"
               }
             ]
           },
@@ -809,13 +809,13 @@
             "ip_name": "산리오(폼폼푸린)",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 2.2,
+            "curr_score": 3.0,
             "prev_score": 3.7,
-            "score_delta": -1.5,
-            "growth_rate": "-40.9%",
-            "count": 2,
+            "score_delta": -0.7,
+            "growth_rate": "-18.2%",
+            "count": 3,
             "prev_count": 1,
-            "appearance_days": 2,
+            "appearance_days": 3,
             "prev_appearance_days": 1,
             "unique_products_count": 1,
             "top10_count": 0,
@@ -824,8 +824,8 @@
               {
                 "product_id": "13869667",
                 "best_rank": 39,
-                "appearance_days": 2,
-                "product_name": "생입/집들이선물 산리오 폼폼푸린 러그 2종 중 택1 + 크리스마스 카드 1장 증정",
+                "appearance_days": 3,
+                "product_name": "생입/집들이선물 산리오 폼폼푸린 러그 2종 중 택1",
                 "brand": "캐릭터침구",
                 "price": "18,000원"
               }
@@ -844,8 +844,8 @@
         },
         {
           "ip_name": "먼작귀/치이카와",
-          "count": 85,
-          "share": "7.1%"
+          "count": 81,
+          "share": "6.8%"
         },
         {
           "ip_name": "카카오프렌즈(춘식이)",
@@ -854,28 +854,28 @@
         },
         {
           "ip_name": "산리오(헬로키티)",
-          "count": 28,
-          "share": "2.3%"
+          "count": 27,
+          "share": "2.2%"
         },
         {
           "ip_name": "리락쿠마",
-          "count": 19,
-          "share": "1.6%"
+          "count": 17,
+          "share": "1.4%"
         },
         {
           "ip_name": "산리오(기타/통합)",
-          "count": 19,
-          "share": "1.6%"
+          "count": 17,
+          "share": "1.4%"
         },
         {
           "ip_name": "카카오프렌즈(기타/통합)",
-          "count": 15,
-          "share": "1.2%"
+          "count": 16,
+          "share": "1.3%"
         },
         {
           "ip_name": "카카오프렌즈(라이언)",
-          "count": 12,
-          "share": "1.0%"
+          "count": 13,
+          "share": "1.1%"
         },
         {
           "ip_name": "산리오(쿠로미)",
@@ -883,9 +883,9 @@
           "share": "0.8%"
         },
         {
-          "ip_name": "스누피/피너츠",
-          "count": 6,
-          "share": "0.5%"
+          "ip_name": "카카오프렌즈(어피치)",
+          "count": 7,
+          "share": "0.6%"
         }
       ],
       "steady_products": [
@@ -934,10 +934,10 @@
         "comparison": {
           "status": "available",
           "period_days": 7,
-          "current_start_date": "20261217",
-          "current_end_date": "20261223",
-          "start_date": "20261210",
-          "end_date": "20261216",
+          "current_start_date": "20261218",
+          "current_end_date": "20261224",
+          "start_date": "20261211",
+          "end_date": "20261217",
           "current_observed_days": 6,
           "observed_days": 6,
           "minimum_observed_days": 4,
@@ -955,18 +955,18 @@
           "growth_threshold_percent": 10,
           "score_method": "카테고리별 공통 수집 범위 N에서 (N+1-순위)를 합산하고 해당 카테고리 수집일 수로 나눈 뒤 합계",
           "score_unit": "수집일당 평균 순위 가중 점수",
-          "note": "최근 7일 (20261217~20261223, 수집 6일) / 직전 7일 (20261210~20261216, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
+          "note": "최근 7일 (20261218~20261224, 수집 6일) / 직전 7일 (20261211~20261217, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
         },
         "rising_ips": [
           {
             "ip_name": "산리오(헬로키티)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 499.3,
-            "prev_score": 380.0,
-            "score_delta": 119.3,
-            "growth_rate": "+31.4%",
-            "count": 28,
+            "curr_score": 483.8,
+            "prev_score": 384.2,
+            "score_delta": 99.7,
+            "growth_rate": "+25.9%",
+            "count": 27,
             "prev_count": 21,
             "appearance_days": 6,
             "prev_appearance_days": 6,
@@ -1004,12 +1004,12 @@
             "ip_name": "카카오프렌즈(춘식이)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 423.7,
-            "prev_score": 363.0,
-            "score_delta": 60.7,
-            "growth_rate": "+16.7%",
+            "curr_score": 443.2,
+            "prev_score": 365.5,
+            "score_delta": 77.7,
+            "growth_rate": "+21.2%",
             "count": 30,
-            "prev_count": 20,
+            "prev_count": 23,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 9,
@@ -1019,14 +1019,14 @@
               {
                 "product_id": "14775958",
                 "best_rank": 1,
-                "appearance_days": 3,
+                "appearance_days": 4,
                 "product_name": "[단독] \"무자기와 춘식이의 특별한 만남\" 무자기X카카오프렌즈 춘식이 김그릇&종지 세트_춘식이",
                 "brand": "프렌즈리빙",
                 "price": "29,900원"
               },
               {
                 "product_id": "10383477",
-                "best_rank": 49,
+                "best_rank": 44,
                 "appearance_days": 6,
                 "product_name": "[새차선물/첫차선물] \"상쾌한 향기가 솔솔\" 톰과 제리X카카오프렌즈 차량방향제_라이언&춘식이",
                 "brand": "프렌즈리빙",
@@ -1043,44 +1043,28 @@
             ]
           },
           {
-            "ip_name": "산리오(기타/통합)",
+            "ip_name": "짱구",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 254.7,
-            "prev_score": 206.2,
-            "score_delta": 48.5,
-            "growth_rate": "+23.5%",
-            "count": 19,
-            "prev_count": 14,
-            "appearance_days": 6,
-            "prev_appearance_days": 6,
-            "unique_products_count": 5,
+            "curr_score": 68.2,
+            "prev_score": 5.5,
+            "score_delta": 62.7,
+            "growth_rate": "+1139.4%",
+            "count": 5,
+            "prev_count": 2,
+            "appearance_days": 5,
+            "prev_appearance_days": 2,
+            "unique_products_count": 1,
             "top10_count": 0,
             "evidence_period": "current",
             "evidence_products": [
               {
-                "product_id": "13015264",
-                "best_rank": 73,
-                "appearance_days": 6,
-                "product_name": "오센트 산리오캐릭터즈 행잉 퍼퓸 SET(본품+추가 리필)",
-                "brand": "오센트",
-                "price": "33,300원"
-              },
-              {
-                "product_id": "10626781",
-                "best_rank": 82,
-                "appearance_days": 6,
-                "product_name": "자취/집들이선물 보퀴진 산리오 헬로키티 빈티지 1인식기 머그컵 집들이 홈카페 세트",
-                "brand": "보퀴진",
-                "price": "25,900원"
-              },
-              {
-                "product_id": "945159",
-                "best_rank": 120,
+                "product_id": "12286765",
+                "best_rank": 102,
                 "appearance_days": 5,
-                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티 + 크리스마스 카드 1장 증정",
-                "brand": "캐릭터침구",
-                "price": "30,000원"
+                "product_name": "친구/조카 선물! 짱구 흰둥이 배빵빵 무드등 인테리어 조명 무선 수유등 집들이 생일 친구 선물용",
+                "brand": "짱구(조명)",
+                "price": "9,900원"
               }
             ]
           },
@@ -1088,12 +1072,12 @@
             "ip_name": "산리오(쿠로미)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 113.0,
-            "prev_score": 70.3,
-            "score_delta": 42.7,
-            "growth_rate": "+60.7%",
+            "curr_score": 113.7,
+            "prev_score": 75.2,
+            "score_delta": 38.5,
+            "growth_rate": "+51.2%",
             "count": 9,
-            "prev_count": 10,
+            "prev_count": 9,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 2,
@@ -1119,81 +1103,13 @@
             ]
           },
           {
-            "ip_name": "짱구",
-            "momentum_type": "RISING",
-            "momentum_badge": "상승",
-            "curr_score": 51.7,
-            "prev_score": 13.3,
-            "score_delta": 38.3,
-            "growth_rate": "+287.5%",
-            "count": 4,
-            "prev_count": 3,
-            "appearance_days": 4,
-            "prev_appearance_days": 3,
-            "unique_products_count": 1,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "12286765",
-                "best_rank": 115,
-                "appearance_days": 4,
-                "product_name": "친구/조카 선물! 짱구 흰둥이 배빵빵 무드등 인테리어 조명 무선 수유등 집들이 생일 친구 선물용",
-                "brand": "짱구(조명)",
-                "price": "9,900원"
-              }
-            ]
-          },
-          {
-            "ip_name": "카카오프렌즈(라이언)",
-            "momentum_type": "RISING",
-            "momentum_badge": "상승",
-            "curr_score": 192.2,
-            "prev_score": 160.7,
-            "score_delta": 31.5,
-            "growth_rate": "+19.6%",
-            "count": 12,
-            "prev_count": 10,
-            "appearance_days": 6,
-            "prev_appearance_days": 6,
-            "unique_products_count": 3,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "10383477",
-                "best_rank": 49,
-                "appearance_days": 6,
-                "product_name": "[새차선물/첫차선물] \"상쾌한 향기가 솔솔\" 톰과 제리X카카오프렌즈 차량방향제_라이언&춘식이",
-                "brand": "프렌즈리빙",
-                "price": "22,000원"
-              },
-              {
-                "product_id": "11566569",
-                "best_rank": 115,
-                "appearance_days": 5,
-                "product_name": "[단독] \"행운과 평안을 기원한다냥\" 액막이 명태_그레이춘식이/춘식이/라이언/어피치/죠르디 (+고체방향제/자석고리 포함)",
-                "brand": "프렌즈인형/피규어",
-                "price": "20,000원"
-              },
-              {
-                "product_id": "7025298",
-                "best_rank": 137,
-                "appearance_days": 1,
-                "product_name": "BEST [단독] \"메가급 귀여움\" 대형 바디필로우_춘식이/리틀라이언/리틀어피치",
-                "brand": "프렌즈인형/피규어",
-                "price": "29,900원"
-              }
-            ]
-          },
-          {
             "ip_name": "스누피/피너츠",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 111.5,
-            "prev_score": 85.8,
-            "score_delta": 25.7,
-            "growth_rate": "+29.9%",
+            "curr_score": 115.7,
+            "prev_score": 82.5,
+            "score_delta": 33.2,
+            "growth_rate": "+40.2%",
             "count": 6,
             "prev_count": 6,
             "appearance_days": 6,
@@ -1213,17 +1129,85 @@
             ]
           },
           {
+            "ip_name": "카카오프렌즈(라이언)",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 197.5,
+            "prev_score": 166.8,
+            "score_delta": 30.7,
+            "growth_rate": "+18.4%",
+            "count": 13,
+            "prev_count": 11,
+            "appearance_days": 6,
+            "prev_appearance_days": 6,
+            "unique_products_count": 3,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "10383477",
+                "best_rank": 44,
+                "appearance_days": 6,
+                "product_name": "[새차선물/첫차선물] \"상쾌한 향기가 솔솔\" 톰과 제리X카카오프렌즈 차량방향제_라이언&춘식이",
+                "brand": "프렌즈리빙",
+                "price": "22,000원"
+              },
+              {
+                "product_id": "11566569",
+                "best_rank": 115,
+                "appearance_days": 5,
+                "product_name": "[단독] \"행운과 평안을 기원한다냥\" 액막이 명태_그레이춘식이/춘식이/라이언/어피치/죠르디 (+고체방향제/자석고리 포함)",
+                "brand": "프렌즈인형/피규어",
+                "price": "20,000원"
+              },
+              {
+                "product_id": "7025298",
+                "best_rank": 137,
+                "appearance_days": 2,
+                "product_name": "BEST [단독] \"메가급 귀여움\" 대형 바디필로우_춘식이/리틀라이언/리틀어피치",
+                "brand": "프렌즈인형/피규어",
+                "price": "29,900원"
+              }
+            ]
+          },
+          {
+            "ip_name": "잔망루피",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 37.8,
+            "prev_score": 7.5,
+            "score_delta": 30.3,
+            "growth_rate": "+404.4%",
+            "count": 5,
+            "prev_count": 3,
+            "appearance_days": 5,
+            "prev_appearance_days": 3,
+            "unique_products_count": 1,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "7322097",
+                "best_rank": 141,
+                "appearance_days": 5,
+                "product_name": "집돌이 집순이 선물 [단독] 뤂덕템 끝판왕! 잔망루피 롱 바디필로우",
+                "brand": "잔망루피(굿즈)",
+                "price": "33,900원"
+              }
+            ]
+          },
+          {
             "ip_name": "카카오프렌즈(어피치)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 49.0,
-            "prev_score": 24.8,
-            "score_delta": 24.2,
-            "growth_rate": "+97.3%",
-            "count": 6,
-            "prev_count": 4,
+            "curr_score": 51.0,
+            "prev_score": 31.2,
+            "score_delta": 19.8,
+            "growth_rate": "+63.6%",
+            "count": 7,
+            "prev_count": 5,
             "appearance_days": 5,
-            "prev_appearance_days": 3,
+            "prev_appearance_days": 4,
             "unique_products_count": 2,
             "top10_count": 0,
             "evidence_period": "current",
@@ -1239,7 +1223,7 @@
               {
                 "product_id": "7025298",
                 "best_rank": 137,
-                "appearance_days": 1,
+                "appearance_days": 2,
                 "product_name": "BEST [단독] \"메가급 귀여움\" 대형 바디필로우_춘식이/리틀라이언/리틀어피치",
                 "brand": "프렌즈인형/피규어",
                 "price": "29,900원"
@@ -1247,43 +1231,17 @@
             ]
           },
           {
-            "ip_name": "잔망루피",
-            "momentum_type": "RISING",
-            "momentum_badge": "상승",
-            "curr_score": 31.3,
-            "prev_score": 7.5,
-            "score_delta": 23.8,
-            "growth_rate": "+317.8%",
-            "count": 4,
-            "prev_count": 3,
-            "appearance_days": 4,
-            "prev_appearance_days": 3,
-            "unique_products_count": 1,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "7322097",
-                "best_rank": 141,
-                "appearance_days": 4,
-                "product_name": "집돌이 집순이 선물 [단독] 뤂덕템 끝판왕! 잔망루피 롱 바디필로우",
-                "brand": "잔망루피(굿즈)",
-                "price": "33,900원"
-              }
-            ]
-          },
-          {
             "ip_name": "카카오프렌즈(죠르디)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 38.3,
-            "prev_score": 20.0,
-            "score_delta": 18.3,
-            "growth_rate": "+91.7%",
+            "curr_score": 39.2,
+            "prev_score": 26.3,
+            "score_delta": 12.8,
+            "growth_rate": "+48.7%",
             "count": 5,
-            "prev_count": 3,
+            "prev_count": 4,
             "appearance_days": 5,
-            "prev_appearance_days": 3,
+            "prev_appearance_days": 4,
             "unique_products_count": 1,
             "top10_count": 0,
             "evidence_period": "current",
@@ -1297,6 +1255,32 @@
                 "price": "20,000원"
               }
             ]
+          },
+          {
+            "ip_name": "포켓몬",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 15.2,
+            "prev_score": 3.8,
+            "score_delta": 11.3,
+            "growth_rate": "+295.7%",
+            "count": 2,
+            "prev_count": 1,
+            "appearance_days": 2,
+            "prev_appearance_days": 1,
+            "unique_products_count": 1,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "10017272",
+                "best_rank": 123,
+                "appearance_days": 2,
+                "product_name": "부담없는 친구선물! 포켓몬 쿨쿨 미니 무드등 피규어 굿즈 4종 택1",
+                "brand": "레토조명",
+                "price": "9,900원"
+              }
+            ]
           }
         ],
         "new_entry_ips": [],
@@ -1305,16 +1289,16 @@
             "ip_name": "가나디",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 2162.7,
-            "prev_score": 1984.7,
-            "score_delta": 178.0,
-            "growth_rate": "+9.0%",
+            "curr_score": 2134.3,
+            "prev_score": 2014.5,
+            "score_delta": 119.8,
+            "growth_rate": "+5.9%",
             "count": 121,
-            "prev_count": 113,
+            "prev_count": 114,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 24,
-            "top10_count": 5,
+            "top10_count": 6,
             "evidence_period": "current",
             "evidence_products": [
               {
@@ -1327,7 +1311,7 @@
               },
               {
                 "product_id": "11743570",
-                "best_rank": 17,
+                "best_rank": 16,
                 "appearance_days": 6,
                 "product_name": "선물만족도 BEST [단독] 가나디 바디필로우 2종 (나안아/라잉) 숙면 베개 애착 쿠션 집들이 대형필로우",
                 "brand": "캐릭터침구",
@@ -1335,7 +1319,7 @@
               },
               {
                 "product_id": "12565680",
-                "best_rank": 27,
+                "best_rank": 22,
                 "appearance_days": 6,
                 "product_name": "가나디 후드 담요 (겨울/따뜻한/귀여운/우정/생일/응원)",
                 "brand": "가나디",
@@ -1347,11 +1331,11 @@
             "ip_name": "카카오프렌즈(기타/통합)",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 338.2,
-            "prev_score": 341.5,
-            "score_delta": -3.3,
-            "growth_rate": "-1.0%",
-            "count": 15,
+            "curr_score": 357.7,
+            "prev_score": 335.7,
+            "score_delta": 22.0,
+            "growth_rate": "+6.6%",
+            "count": 16,
             "prev_count": 16,
             "appearance_days": 6,
             "prev_appearance_days": 6,
@@ -1362,14 +1346,14 @@
               {
                 "product_id": "14775958",
                 "best_rank": 1,
-                "appearance_days": 3,
+                "appearance_days": 4,
                 "product_name": "[단독] \"무자기와 춘식이의 특별한 만남\" 무자기X카카오프렌즈 춘식이 김그릇&종지 세트_춘식이",
                 "brand": "프렌즈리빙",
                 "price": "29,900원"
               },
               {
                 "product_id": "10383477",
-                "best_rank": 49,
+                "best_rank": 44,
                 "appearance_days": 6,
                 "product_name": "[새차선물/첫차선물] \"상쾌한 향기가 솔솔\" 톰과 제리X카카오프렌즈 차량방향제_라이언&춘식이",
                 "brand": "프렌즈리빙",
@@ -1386,13 +1370,55 @@
             ]
           },
           {
+            "ip_name": "산리오(기타/통합)",
+            "momentum_type": "STABLE",
+            "momentum_badge": "안정적 강세",
+            "curr_score": 237.5,
+            "prev_score": 225.2,
+            "score_delta": 12.3,
+            "growth_rate": "+5.5%",
+            "count": 17,
+            "prev_count": 16,
+            "appearance_days": 6,
+            "prev_appearance_days": 6,
+            "unique_products_count": 4,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "13015264",
+                "best_rank": 73,
+                "appearance_days": 6,
+                "product_name": "오센트 산리오캐릭터즈 행잉 퍼퓸 SET(본품+추가 리필)",
+                "brand": "오센트",
+                "price": "33,300원"
+              },
+              {
+                "product_id": "10626781",
+                "best_rank": 82,
+                "appearance_days": 6,
+                "product_name": "자취/집들이선물 보퀴진 산리오 헬로키티 빈티지 1인식기 머그컵 집들이 홈카페 세트",
+                "brand": "보퀴진",
+                "price": "25,900원"
+              },
+              {
+                "product_id": "945159",
+                "best_rank": 120,
+                "appearance_days": 4,
+                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티 + 크리스마스 카드 1장 증정",
+                "brand": "캐릭터침구",
+                "price": "30,000원"
+              }
+            ]
+          },
+          {
             "ip_name": "톰과제리",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 143.2,
-            "prev_score": 135.8,
-            "score_delta": 7.3,
-            "growth_rate": "+5.4%",
+            "curr_score": 146.5,
+            "prev_score": 135.7,
+            "score_delta": 10.8,
+            "growth_rate": "+8.0%",
             "count": 6,
             "prev_count": 6,
             "appearance_days": 6,
@@ -1403,7 +1429,7 @@
             "evidence_products": [
               {
                 "product_id": "10383477",
-                "best_rank": 49,
+                "best_rank": 44,
                 "appearance_days": 6,
                 "product_name": "[새차선물/첫차선물] \"상쾌한 향기가 솔솔\" 톰과 제리X카카오프렌즈 차량방향제_라이언&춘식이",
                 "brand": "프렌즈리빙",
@@ -1417,15 +1443,15 @@
             "ip_name": "먼작귀/치이카와",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 1688.8,
-            "prev_score": 2165.7,
-            "score_delta": -476.8,
-            "growth_rate": "-22.0%",
-            "count": 85,
+            "curr_score": 1639.2,
+            "prev_score": 2104.7,
+            "score_delta": -465.5,
+            "growth_rate": "-22.1%",
+            "count": 81,
             "prev_count": 113,
             "appearance_days": 6,
             "prev_appearance_days": 6,
-            "unique_products_count": 21,
+            "unique_products_count": 18,
             "top10_count": 12,
             "evidence_period": "current",
             "evidence_products": [
@@ -1448,7 +1474,7 @@
               {
                 "product_id": "14465253",
                 "best_rank": 16,
-                "appearance_days": 6,
+                "appearance_days": 5,
                 "product_name": "(12월말 재입고) 먼작귀 스트레스볼 키링 3종 치이카와 가르마 하치와레 우사기 토끼",
                 "brand": "먼작귀(팬시)",
                 "price": "12,000원"
@@ -1456,13 +1482,55 @@
             ]
           },
           {
+            "ip_name": "리락쿠마",
+            "momentum_type": "FALLING",
+            "momentum_badge": "하락",
+            "curr_score": 295.3,
+            "prev_score": 374.0,
+            "score_delta": -78.7,
+            "growth_rate": "-21.0%",
+            "count": 17,
+            "prev_count": 20,
+            "appearance_days": 6,
+            "prev_appearance_days": 6,
+            "unique_products_count": 4,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "13772143",
+                "best_rank": 11,
+                "appearance_days": 6,
+                "product_name": "'NEW'[단독] 리락쿠마 페이스 머그 텀블러 360ml 보온 보냉 캐릭터 생일 응원 학생 직장인 따뜻한 겨울 연말 크리스마스",
+                "brand": "캐릭터주방",
+                "price": "22,000원"
+              },
+              {
+                "product_id": "13838069",
+                "best_rank": 76,
+                "appearance_days": 6,
+                "product_name": "리락쿠마 조리개 파우치 4종",
+                "brand": "인형",
+                "price": "8,800원"
+              },
+              {
+                "product_id": "14382794",
+                "best_rank": 175,
+                "appearance_days": 4,
+                "product_name": "크리스마스 카드 증정 [단독/선런칭] NEW 리락쿠마 대용량 텀블러 600ml 2종 택1 손잡이 빨대 보온 보냉 사무실 따뜻한 크리스마스 연말 선물",
+                "brand": "캐릭터주방",
+                "price": "19,900원"
+              }
+            ]
+          },
+          {
             "ip_name": "몬치치",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 29.8,
-            "prev_score": 73.3,
-            "score_delta": -43.5,
-            "growth_rate": "-59.3%",
+            "curr_score": 27.0,
+            "prev_score": 70.2,
+            "score_delta": -43.2,
+            "growth_rate": "-61.5%",
             "count": 5,
             "prev_count": 7,
             "appearance_days": 5,
@@ -1480,80 +1548,12 @@
                 "price": "22,900원"
               },
               {
-                "product_id": "14439923",
-                "best_rank": 162,
+                "product_id": "14256350",
+                "best_rank": 179,
                 "appearance_days": 1,
-                "product_name": "몬치치 2027 A4 탁상 캘린더 달력 (데스크 책상 새해 신년 선물 플랜 월간 날짜 데스크 친구 가족 응원 캐릭터)",
-                "brand": "캐릭터팬시",
-                "price": "8,900원"
-              }
-            ]
-          },
-          {
-            "ip_name": "리락쿠마",
-            "momentum_type": "FALLING",
-            "momentum_badge": "하락",
-            "curr_score": 304.7,
-            "prev_score": 345.7,
-            "score_delta": -41.0,
-            "growth_rate": "-11.9%",
-            "count": 19,
-            "prev_count": 18,
-            "appearance_days": 6,
-            "prev_appearance_days": 6,
-            "unique_products_count": 5,
-            "top10_count": 1,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "13772143",
-                "best_rank": 4,
-                "appearance_days": 6,
-                "product_name": "'NEW'[단독] 리락쿠마 페이스 머그 텀블러 360ml 보온 보냉 캐릭터 생일 응원 학생 직장인 따뜻한 겨울 연말 크리스마스",
-                "brand": "캐릭터주방",
-                "price": "22,000원"
-              },
-              {
-                "product_id": "13838069",
-                "best_rank": 89,
-                "appearance_days": 6,
-                "product_name": "리락쿠마 조리개 파우치 4종",
-                "brand": "인형",
-                "price": "8,800원"
-              },
-              {
-                "product_id": "14382794",
-                "best_rank": 144,
-                "appearance_days": 5,
-                "product_name": "크리스마스 카드 증정 [단독/선런칭] NEW 리락쿠마 대용량 텀블러 600ml 2종 택1 손잡이 빨대 보온 보냉 사무실 따뜻한 크리스마스 연말 선물",
-                "brand": "캐릭터주방",
-                "price": "19,900원"
-              }
-            ]
-          },
-          {
-            "ip_name": "빵빵이",
-            "momentum_type": "FALLING",
-            "momentum_badge": "하락",
-            "curr_score": 0,
-            "prev_score": 12.3,
-            "score_delta": -12.3,
-            "growth_rate": "-100.0%",
-            "count": 0,
-            "prev_count": 1,
-            "appearance_days": 0,
-            "prev_appearance_days": 1,
-            "unique_products_count": 0,
-            "top10_count": 0,
-            "evidence_period": "previous",
-            "evidence_products": [
-              {
-                "product_id": "12617143",
-                "best_rank": 127,
-                "appearance_days": 1,
-                "product_name": "연말엔 쓸없선 테토남 빵빵이 팔베개 쿠션 ㅣ 숙면 꿀잠 불면 마니또 여자친구 웃긴 침구 쓸데없는 자취 바디필로우 인형 쓸모없는 신박한 선물",
-                "brand": "굴강",
-                "price": "17,900원"
+                "product_name": "몬치치 모니터 방향제",
+                "brand": "로이체(인테리어)",
+                "price": "29,900원"
               }
             ]
           },
@@ -1622,18 +1622,18 @@
         },
         {
           "ip_name": "먼작귀/치이카와",
-          "count": 53,
-          "share": "17.7%"
+          "count": 50,
+          "share": "16.7%"
         },
         {
           "ip_name": "카카오프렌즈(춘식이)",
-          "count": 21,
-          "share": "7.0%"
+          "count": 22,
+          "share": "7.3%"
         },
         {
           "ip_name": "산리오(헬로키티)",
-          "count": 8,
-          "share": "2.7%"
+          "count": 9,
+          "share": "3.0%"
         },
         {
           "ip_name": "리락쿠마",
@@ -1661,7 +1661,7 @@
           "share": "2.0%"
         },
         {
-          "ip_name": "몬치치",
+          "ip_name": "빵빵이",
           "count": 5,
           "share": "1.7%"
         }
@@ -1712,10 +1712,10 @@
         "comparison": {
           "status": "available",
           "period_days": 7,
-          "current_start_date": "20261217",
-          "current_end_date": "20261223",
-          "start_date": "20261210",
-          "end_date": "20261216",
+          "current_start_date": "20261218",
+          "current_end_date": "20261224",
+          "start_date": "20261211",
+          "end_date": "20261217",
           "current_observed_days": 6,
           "observed_days": 6,
           "minimum_observed_days": 4,
@@ -1733,23 +1733,23 @@
           "growth_threshold_percent": 10,
           "score_method": "카테고리별 공통 수집 범위 N에서 (N+1-순위)를 합산하고 해당 카테고리 수집일 수로 나눈 뒤 합계",
           "score_unit": "수집일당 평균 순위 가중 점수",
-          "note": "최근 7일 (20261217~20261223, 수집 6일) / 직전 7일 (20261210~20261216, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
+          "note": "최근 7일 (20261218~20261224, 수집 6일) / 직전 7일 (20261211~20261217, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
         },
         "rising_ips": [
           {
             "ip_name": "가나디",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 374.8,
-            "prev_score": 324.5,
-            "score_delta": 50.3,
-            "growth_rate": "+15.5%",
+            "curr_score": 375.2,
+            "prev_score": 332.3,
+            "score_delta": 42.8,
+            "growth_rate": "+12.9%",
             "count": 66,
             "prev_count": 59,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 13,
-            "top10_count": 19,
+            "top10_count": 18,
             "evidence_period": "current",
             "evidence_products": [
               {
@@ -1762,7 +1762,7 @@
               },
               {
                 "product_id": "14396305",
-                "best_rank": 5,
+                "best_rank": 3,
                 "appearance_days": 6,
                 "product_name": "가나디 2027 탁상형 캘린더 (탁상달력/응원/수능/친구/직장인/새해/신년선물)",
                 "brand": "가나디",
@@ -1779,41 +1779,15 @@
             ]
           },
           {
-            "ip_name": "실바니안패밀리",
-            "momentum_type": "RISING",
-            "momentum_badge": "상승",
-            "curr_score": 15.3,
-            "prev_score": 1.7,
-            "score_delta": 13.7,
-            "growth_rate": "+820.0%",
-            "count": 5,
-            "prev_count": 1,
-            "appearance_days": 5,
-            "prev_appearance_days": 1,
-            "unique_products_count": 1,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "13261774",
-                "best_rank": 29,
-                "appearance_days": 5,
-                "product_name": "5872-실바니안 블라인드백 15차(아기 숲속요정)",
-                "brand": "실바니안",
-                "price": "13,800원"
-              }
-            ]
-          },
-          {
             "ip_name": "카카오프렌즈(춘식이)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 73.2,
-            "prev_score": 63.2,
-            "score_delta": 10.0,
-            "growth_rate": "+15.8%",
-            "count": 21,
-            "prev_count": 20,
+            "curr_score": 75.5,
+            "prev_score": 62.0,
+            "score_delta": 13.5,
+            "growth_rate": "+21.8%",
+            "count": 22,
+            "prev_count": 19,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 5,
@@ -1847,13 +1821,65 @@
             ]
           },
           {
+            "ip_name": "실바니안패밀리",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 15.7,
+            "prev_score": 4.0,
+            "score_delta": 11.7,
+            "growth_rate": "+291.7%",
+            "count": 5,
+            "prev_count": 2,
+            "appearance_days": 5,
+            "prev_appearance_days": 2,
+            "unique_products_count": 1,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "13261774",
+                "best_rank": 29,
+                "appearance_days": 5,
+                "product_name": "5872-실바니안 블라인드백 15차(아기 숲속요정)",
+                "brand": "실바니안",
+                "price": "13,800원"
+              }
+            ]
+          },
+          {
+            "ip_name": "빵빵이",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 9.7,
+            "prev_score": 6.0,
+            "score_delta": 3.7,
+            "growth_rate": "+61.1%",
+            "count": 5,
+            "prev_count": 5,
+            "appearance_days": 5,
+            "prev_appearance_days": 5,
+            "unique_products_count": 1,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "12617143",
+                "best_rank": 36,
+                "appearance_days": 5,
+                "product_name": "연말엔 쓸없선 테토남 빵빵이 팔베개 쿠션 ㅣ 숙면 꿀잠 불면 마니또 여자친구 웃긴 침구 쓸데없는 자취 바디필로우 인형 쓸모없는 신박한 선물",
+                "brand": "굴강",
+                "price": "17,900원"
+              }
+            ]
+          },
+          {
             "ip_name": "카카오프렌즈(라이언)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 22.7,
-            "prev_score": 18.0,
-            "score_delta": 4.7,
-            "growth_rate": "+25.9%",
+            "curr_score": 23.5,
+            "prev_score": 19.8,
+            "score_delta": 3.7,
+            "growth_rate": "+18.5%",
             "count": 6,
             "prev_count": 6,
             "appearance_days": 6,
@@ -1876,10 +1902,10 @@
             "ip_name": "카카오프렌즈(어피치)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 22.7,
-            "prev_score": 18.0,
-            "score_delta": 4.7,
-            "growth_rate": "+25.9%",
+            "curr_score": 23.5,
+            "prev_score": 19.8,
+            "score_delta": 3.7,
+            "growth_rate": "+18.5%",
             "count": 6,
             "prev_count": 6,
             "appearance_days": 6,
@@ -1902,10 +1928,10 @@
             "ip_name": "카카오프렌즈(죠르디)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 22.7,
-            "prev_score": 18.0,
-            "score_delta": 4.7,
-            "growth_rate": "+25.9%",
+            "curr_score": 23.5,
+            "prev_score": 19.8,
+            "score_delta": 3.7,
+            "growth_rate": "+18.5%",
             "count": 6,
             "prev_count": 6,
             "appearance_days": 6,
@@ -1958,10 +1984,10 @@
             "ip_name": "카카오프렌즈(기타/통합)",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 35.3,
-            "prev_score": 35.7,
-            "score_delta": -0.3,
-            "growth_rate": "-0.9%",
+            "curr_score": 36.3,
+            "prev_score": 34.5,
+            "score_delta": 1.8,
+            "growth_rate": "+5.3%",
             "count": 6,
             "prev_count": 6,
             "appearance_days": 6,
@@ -1984,10 +2010,10 @@
             "ip_name": "리락쿠마",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 33.7,
-            "prev_score": 33.3,
-            "score_delta": 0.3,
-            "growth_rate": "+1.0%",
+            "curr_score": 33.3,
+            "prev_score": 36.0,
+            "score_delta": -2.7,
+            "growth_rate": "-7.4%",
             "count": 6,
             "prev_count": 7,
             "appearance_days": 6,
@@ -1998,7 +2024,7 @@
             "evidence_products": [
               {
                 "product_id": "13838069",
-                "best_rank": 15,
+                "best_rank": 16,
                 "appearance_days": 6,
                 "product_name": "리락쿠마 조리개 파우치 4종",
                 "brand": "인형",
@@ -2007,122 +2033,18 @@
             ]
           },
           {
-            "ip_name": "빵빵이",
+            "ip_name": "산리오(헬로키티)",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 9.5,
-            "prev_score": 10.2,
-            "score_delta": -0.7,
-            "growth_rate": "-6.6%",
-            "count": 5,
+            "curr_score": 7.3,
+            "prev_score": 7.5,
+            "score_delta": -0.2,
+            "growth_rate": "-2.2%",
+            "count": 9,
             "prev_count": 5,
-            "appearance_days": 5,
-            "prev_appearance_days": 5,
-            "unique_products_count": 1,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "12617143",
-                "best_rank": 36,
-                "appearance_days": 5,
-                "product_name": "연말엔 쓸없선 테토남 빵빵이 팔베개 쿠션 ㅣ 숙면 꿀잠 불면 마니또 여자친구 웃긴 침구 쓸데없는 자취 바디필로우 인형 쓸모없는 신박한 선물",
-                "brand": "굴강",
-                "price": "17,900원"
-              }
-            ]
-          }
-        ],
-        "falling_ips": [
-          {
-            "ip_name": "먼작귀/치이카와",
-            "momentum_type": "FALLING",
-            "momentum_badge": "하락",
-            "curr_score": 263.0,
-            "prev_score": 324.7,
-            "score_delta": -61.7,
-            "growth_rate": "-19.0%",
-            "count": 53,
-            "prev_count": 64,
-            "appearance_days": 6,
-            "prev_appearance_days": 6,
-            "unique_products_count": 12,
-            "top10_count": 20,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "14465253",
-                "best_rank": 4,
-                "appearance_days": 6,
-                "product_name": "(12월말 재입고) 먼작귀 스트레스볼 키링 3종 치이카와 가르마 하치와레 우사기 토끼",
-                "brand": "먼작귀(팬시)",
-                "price": "12,000원"
-              },
-              {
-                "product_id": "14503291",
-                "best_rank": 4,
-                "appearance_days": 6,
-                "product_name": "[먼작귀] 치이카와 뉴 미니 파우치 5종 (택1) (치이카와, 하치와레, 우사기, 모몽가, 카니) 뉴 미니파우치 치이카와",
-                "brand": "먼작귀(팬시)",
-                "price": "8,900원"
-              },
-              {
-                "product_id": "14472755",
-                "best_rank": 6,
-                "appearance_days": 6,
-                "product_name": "먼작귀 2027 데스크 캘린더 달력 (새해/취업/응원/친구/신년/선물추천)",
-                "brand": "캐릭터팬시",
-                "price": "10,900원"
-              }
-            ]
-          },
-          {
-            "ip_name": "몬치치",
-            "momentum_type": "FALLING",
-            "momentum_badge": "하락",
-            "curr_score": 18.5,
-            "prev_score": 27.7,
-            "score_delta": -9.2,
-            "growth_rate": "-33.1%",
-            "count": 5,
-            "prev_count": 6,
-            "appearance_days": 5,
-            "prev_appearance_days": 6,
-            "unique_products_count": 2,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "14794159",
-                "best_rank": 22,
-                "appearance_days": 4,
-                "product_name": "[예약배송] 몬치치 만년 다이어리 (2027 만년형 일기장 새해 입학 새학기 직장인 사무실 학생 친구 응원 선물)",
-                "brand": "캐릭터팬시",
-                "price": "22,900원"
-              },
-              {
-                "product_id": "14439923",
-                "best_rank": 30,
-                "appearance_days": 1,
-                "product_name": "몬치치 2027 A4 탁상 캘린더 달력 (데스크 책상 새해 신년 선물 플랜 월간 날짜 데스크 친구 가족 응원 캐릭터)",
-                "brand": "캐릭터팬시",
-                "price": "8,900원"
-              }
-            ]
-          },
-          {
-            "ip_name": "산리오(헬로키티)",
-            "momentum_type": "FALLING",
-            "momentum_badge": "하락",
-            "curr_score": 7.2,
-            "prev_score": 9.5,
-            "score_delta": -2.3,
-            "growth_rate": "-24.6%",
-            "count": 8,
-            "prev_count": 6,
             "appearance_days": 6,
             "prev_appearance_days": 5,
-            "unique_products_count": 2,
+            "unique_products_count": 3,
             "top10_count": 0,
             "evidence_period": "current",
             "evidence_products": [
@@ -2136,11 +2058,89 @@
               },
               {
                 "product_id": "12956735",
-                "best_rank": 43,
+                "best_rank": 44,
                 "appearance_days": 3,
                 "product_name": "귀여운선물 레트로 무드 데스크테리어! 스트라이프 키티 펜꽂이 브러쉬홀더 연필꽂이 책상정리",
                 "brand": "트렌디홈",
                 "price": "7,900원"
+              },
+              {
+                "product_id": "13008650",
+                "best_rank": 49,
+                "appearance_days": 1,
+                "product_name": "헬로키티X지수 플러시키링 단품(랜덤 1종 발송)",
+                "brand": "헬로키티x지수",
+                "price": "34,000원"
+              }
+            ]
+          }
+        ],
+        "falling_ips": [
+          {
+            "ip_name": "먼작귀/치이카와",
+            "momentum_type": "FALLING",
+            "momentum_badge": "하락",
+            "curr_score": 249.8,
+            "prev_score": 314.7,
+            "score_delta": -64.8,
+            "growth_rate": "-20.6%",
+            "count": 50,
+            "prev_count": 63,
+            "appearance_days": 6,
+            "prev_appearance_days": 6,
+            "unique_products_count": 12,
+            "top10_count": 19,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "14465253",
+                "best_rank": 4,
+                "appearance_days": 5,
+                "product_name": "(12월말 재입고) 먼작귀 스트레스볼 키링 3종 치이카와 가르마 하치와레 우사기 토끼",
+                "brand": "먼작귀(팬시)",
+                "price": "12,000원"
+              },
+              {
+                "product_id": "14503291",
+                "best_rank": 5,
+                "appearance_days": 6,
+                "product_name": "[먼작귀] 치이카와 뉴 미니 파우치 5종 (택1) (치이카와, 하치와레, 우사기, 모몽가, 카니) 뉴 미니파우치 치이카와",
+                "brand": "먼작귀(팬시)",
+                "price": "8,900원"
+              },
+              {
+                "product_id": "12319916",
+                "best_rank": 8,
+                "appearance_days": 6,
+                "product_name": "친구/직장동료선물 먼작귀 온천가습기 미니가습기 USB 탁상용 사무실 캐릭터 가습기",
+                "brand": "먼작귀(팬시)",
+                "price": "35,000원"
+              }
+            ]
+          },
+          {
+            "ip_name": "몬치치",
+            "momentum_type": "FALLING",
+            "momentum_badge": "하락",
+            "curr_score": 15.0,
+            "prev_score": 26.7,
+            "score_delta": -11.7,
+            "growth_rate": "-43.8%",
+            "count": 4,
+            "prev_count": 6,
+            "appearance_days": 4,
+            "prev_appearance_days": 6,
+            "unique_products_count": 1,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "14794159",
+                "best_rank": 22,
+                "appearance_days": 4,
+                "product_name": "[예약배송] 몬치치 만년 다이어리 (2027 만년형 일기장 새해 입학 새학기 직장인 사무실 학생 친구 응원 선물)",
+                "brand": "캐릭터팬시",
+                "price": "22,900원"
               }
             ]
           }
@@ -2152,13 +2152,13 @@
       "top_ips": [
         {
           "ip_name": "먼작귀/치이카와",
-          "count": 44,
-          "share": "14.7%"
+          "count": 43,
+          "share": "14.3%"
         },
         {
           "ip_name": "가나디",
-          "count": 39,
-          "share": "13.0%"
+          "count": 38,
+          "share": "12.7%"
         },
         {
           "ip_name": "산리오(기타/통합)",
@@ -2172,13 +2172,18 @@
         },
         {
           "ip_name": "카카오프렌즈(춘식이)",
-          "count": 13,
-          "share": "4.3%"
+          "count": 14,
+          "share": "4.7%"
         },
         {
           "ip_name": "리락쿠마",
           "count": 8,
           "share": "2.7%"
+        },
+        {
+          "ip_name": "산리오(한교동)",
+          "count": 6,
+          "share": "2.0%"
         },
         {
           "ip_name": "잔망루피",
@@ -2194,11 +2199,6 @@
           "ip_name": "카카오프렌즈(어피치)",
           "count": 6,
           "share": "2.0%"
-        },
-        {
-          "ip_name": "산리오(한교동)",
-          "count": 5,
-          "share": "1.7%"
         }
       ],
       "steady_products": [
@@ -2247,10 +2247,10 @@
         "comparison": {
           "status": "available",
           "period_days": 7,
-          "current_start_date": "20261217",
-          "current_end_date": "20261223",
-          "start_date": "20261210",
-          "end_date": "20261216",
+          "current_start_date": "20261218",
+          "current_end_date": "20261224",
+          "start_date": "20261211",
+          "end_date": "20261217",
           "current_observed_days": 6,
           "observed_days": 6,
           "minimum_observed_days": 4,
@@ -2268,43 +2268,17 @@
           "growth_threshold_percent": 10,
           "score_method": "카테고리별 공통 수집 범위 N에서 (N+1-순위)를 합산하고 해당 카테고리 수집일 수로 나눈 뒤 합계",
           "score_unit": "수집일당 평균 순위 가중 점수",
-          "note": "최근 7일 (20261217~20261223, 수집 6일) / 직전 7일 (20261210~20261216, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
+          "note": "최근 7일 (20261218~20261224, 수집 6일) / 직전 7일 (20261211~20261217, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
         },
         "rising_ips": [
           {
             "ip_name": "카카오프렌즈(어피치)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 31.3,
-            "prev_score": 10.8,
-            "score_delta": 20.5,
-            "growth_rate": "+189.2%",
-            "count": 6,
-            "prev_count": 3,
-            "appearance_days": 6,
-            "prev_appearance_days": 3,
-            "unique_products_count": 1,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "7025298",
-                "best_rank": 14,
-                "appearance_days": 6,
-                "product_name": "BEST [단독] \"메가급 귀여움\" 대형 바디필로우_춘식이/리틀라이언/리틀어피치",
-                "brand": "프렌즈인형/피규어",
-                "price": "29,900원"
-              }
-            ]
-          },
-          {
-            "ip_name": "카카오프렌즈(라이언)",
-            "momentum_type": "RISING",
-            "momentum_badge": "상승",
-            "curr_score": 31.3,
-            "prev_score": 14.2,
-            "score_delta": 17.2,
-            "growth_rate": "+121.2%",
+            "curr_score": 31.7,
+            "prev_score": 15.7,
+            "score_delta": 16.0,
+            "growth_rate": "+102.1%",
             "count": 6,
             "prev_count": 4,
             "appearance_days": 6,
@@ -2327,12 +2301,12 @@
             "ip_name": "산리오(헬로키티)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 72.5,
-            "prev_score": 61.2,
-            "score_delta": 11.3,
-            "growth_rate": "+18.5%",
+            "curr_score": 72.3,
+            "prev_score": 57.7,
+            "score_delta": 14.7,
+            "growth_rate": "+25.4%",
             "count": 18,
-            "prev_count": 19,
+            "prev_count": 18,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 3,
@@ -2343,7 +2317,7 @@
                 "product_id": "945159",
                 "best_rank": 14,
                 "appearance_days": 6,
-                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티 + 크리스마스 카드 1장 증정",
+                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티",
                 "brand": "캐릭터침구",
                 "price": "30,000원"
               },
@@ -2366,18 +2340,78 @@
             ]
           },
           {
+            "ip_name": "산리오(한교동)",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 14.3,
+            "prev_score": 0.5,
+            "score_delta": 13.8,
+            "growth_rate": "+2766.7%",
+            "count": 6,
+            "prev_count": 1,
+            "appearance_days": 5,
+            "prev_appearance_days": 1,
+            "unique_products_count": 2,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "10782325",
+                "best_rank": 32,
+                "appearance_days": 5,
+                "product_name": "한교동 응원선물 산리오캐릭터즈 한교동 바디필로우 퍼니",
+                "brand": "캐릭터침구",
+                "price": "30,000원"
+              },
+              {
+                "product_id": "11972978",
+                "best_rank": 47,
+                "appearance_days": 1,
+                "product_name": "생일/집들이선물 산리오 한교동 러그 발매트 페이스 + 크리스마스 카드 1장 증정",
+                "brand": "캐릭터침구",
+                "price": "18,000원"
+              }
+            ]
+          },
+          {
+            "ip_name": "카카오프렌즈(라이언)",
+            "momentum_type": "RISING",
+            "momentum_badge": "상승",
+            "curr_score": 31.7,
+            "prev_score": 19.0,
+            "score_delta": 12.7,
+            "growth_rate": "+66.7%",
+            "count": 6,
+            "prev_count": 5,
+            "appearance_days": 6,
+            "prev_appearance_days": 5,
+            "unique_products_count": 1,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "7025298",
+                "best_rank": 14,
+                "appearance_days": 6,
+                "product_name": "BEST [단독] \"메가급 귀여움\" 대형 바디필로우_춘식이/리틀라이언/리틀어피치",
+                "brand": "프렌즈인형/피규어",
+                "price": "29,900원"
+              }
+            ]
+          },
+          {
             "ip_name": "카카오프렌즈(춘식이)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 46.2,
-            "prev_score": 36.5,
-            "score_delta": 9.7,
-            "growth_rate": "+26.5%",
-            "count": 13,
-            "prev_count": 14,
+            "curr_score": 46.8,
+            "prev_score": 39.5,
+            "score_delta": 7.3,
+            "growth_rate": "+18.6%",
+            "count": 14,
+            "prev_count": 15,
             "appearance_days": 6,
             "prev_appearance_days": 6,
-            "unique_products_count": 4,
+            "unique_products_count": 5,
             "top10_count": 0,
             "evidence_period": "current",
             "evidence_products": [
@@ -2408,78 +2442,28 @@
             ]
           },
           {
-            "ip_name": "산리오(한교동)",
+            "ip_name": "잔망루피",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 11.8,
-            "prev_score": 4.2,
-            "score_delta": 7.7,
-            "growth_rate": "+184.0%",
-            "count": 5,
-            "prev_count": 3,
-            "appearance_days": 4,
-            "prev_appearance_days": 2,
-            "unique_products_count": 2,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "10782325",
-                "best_rank": 32,
-                "appearance_days": 4,
-                "product_name": "한교동 응원선물 산리오캐릭터즈 한교동 바디필로우 퍼니 + 크리스마스 카드 1장 증정",
-                "brand": "캐릭터침구",
-                "price": "30,000원"
-              },
-              {
-                "product_id": "11972978",
-                "best_rank": 47,
-                "appearance_days": 1,
-                "product_name": "생일/집들이선물 산리오 한교동 러그 발매트 페이스 + 크리스마스 카드 1장 증정",
-                "brand": "캐릭터침구",
-                "price": "18,000원"
-              }
-            ]
-          },
-          {
-            "ip_name": "산리오(기타/통합)",
-            "momentum_type": "RISING",
-            "momentum_badge": "상승",
-            "curr_score": 60.8,
-            "prev_score": 54.2,
-            "score_delta": 6.7,
-            "growth_rate": "+12.3%",
-            "count": 19,
-            "prev_count": 16,
+            "curr_score": 33.8,
+            "prev_score": 28.8,
+            "score_delta": 5.0,
+            "growth_rate": "+17.3%",
+            "count": 6,
+            "prev_count": 6,
             "appearance_days": 6,
             "prev_appearance_days": 6,
-            "unique_products_count": 7,
+            "unique_products_count": 1,
             "top10_count": 0,
             "evidence_period": "current",
             "evidence_products": [
               {
-                "product_id": "945159",
-                "best_rank": 14,
+                "product_id": "7322097",
+                "best_rank": 16,
                 "appearance_days": 6,
-                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티 + 크리스마스 카드 1장 증정",
-                "brand": "캐릭터침구",
-                "price": "30,000원"
-              },
-              {
-                "product_id": "14692922",
-                "best_rank": 14,
-                "appearance_days": 3,
-                "product_name": "국내생산/방꾸미기 산리오 우사하나 패치워크 침구세트(차렵이불+베개커버)",
-                "brand": "캐릭터침구",
-                "price": "94,000원"
-              },
-              {
-                "product_id": "10782325",
-                "best_rank": 32,
-                "appearance_days": 4,
-                "product_name": "한교동 응원선물 산리오캐릭터즈 한교동 바디필로우 퍼니 + 크리스마스 카드 1장 증정",
-                "brand": "캐릭터침구",
-                "price": "30,000원"
+                "product_name": "집돌이 집순이 선물 [단독] 뤂덕템 끝판왕! 잔망루피 롱 바디필로우",
+                "brand": "잔망루피(굿즈)",
+                "price": "33,900원"
               }
             ]
           }
@@ -2490,16 +2474,16 @@
             "ip_name": "먼작귀/치이카와",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 256.0,
-            "prev_score": 283.7,
-            "score_delta": -27.7,
-            "growth_rate": "-9.8%",
-            "count": 44,
+            "curr_score": 255.8,
+            "prev_score": 278.7,
+            "score_delta": -22.8,
+            "growth_rate": "-8.2%",
+            "count": 43,
             "prev_count": 47,
             "appearance_days": 6,
             "prev_appearance_days": 6,
             "unique_products_count": 8,
-            "top10_count": 28,
+            "top10_count": 27,
             "evidence_period": "current",
             "evidence_products": [
               {
@@ -2520,7 +2504,7 @@
               },
               {
                 "product_id": "7896387",
-                "best_rank": 4,
+                "best_rank": 5,
                 "appearance_days": 6,
                 "product_name": "생일/집들이선물추천 먼작귀 굿즈  발매트 러그 인테리어소품 선물 5종옵션 택1 (치이카와/가르마/토끼/밤만쥬/하늘다람쥐)",
                 "brand": "캐릭터침구",
@@ -2532,11 +2516,11 @@
             "ip_name": "가나디",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 208.0,
-            "prev_score": 202.5,
-            "score_delta": 5.5,
-            "growth_rate": "+2.7%",
-            "count": 39,
+            "curr_score": 204.5,
+            "prev_score": 204.2,
+            "score_delta": 0.3,
+            "growth_rate": "+0.2%",
+            "count": 38,
             "prev_count": 40,
             "appearance_days": 6,
             "prev_appearance_days": 6,
@@ -2571,28 +2555,44 @@
             ]
           },
           {
-            "ip_name": "잔망루피",
+            "ip_name": "산리오(기타/통합)",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 32.2,
-            "prev_score": 30.3,
-            "score_delta": 1.8,
-            "growth_rate": "+6.0%",
-            "count": 6,
-            "prev_count": 6,
+            "curr_score": 56.8,
+            "prev_score": 58.5,
+            "score_delta": -1.7,
+            "growth_rate": "-2.8%",
+            "count": 19,
+            "prev_count": 16,
             "appearance_days": 6,
             "prev_appearance_days": 6,
-            "unique_products_count": 1,
+            "unique_products_count": 6,
             "top10_count": 0,
             "evidence_period": "current",
             "evidence_products": [
               {
-                "product_id": "7322097",
-                "best_rank": 16,
+                "product_id": "945159",
+                "best_rank": 14,
                 "appearance_days": 6,
-                "product_name": "집돌이 집순이 선물 [단독] 뤂덕템 끝판왕! 잔망루피 롱 바디필로우",
-                "brand": "잔망루피(굿즈)",
-                "price": "33,900원"
+                "product_name": "생일/기념일선물추천 산리오 헬로키티 바디필로우 롱필로우 롱쿠션 인형 큐티",
+                "brand": "캐릭터침구",
+                "price": "30,000원"
+              },
+              {
+                "product_id": "14692922",
+                "best_rank": 22,
+                "appearance_days": 2,
+                "product_name": "국내생산/방꾸미기 산리오 우사하나 패치워크 침구세트(차렵이불+베개커버)",
+                "brand": "캐릭터침구",
+                "price": "94,000원"
+              },
+              {
+                "product_id": "10782325",
+                "best_rank": 32,
+                "appearance_days": 5,
+                "product_name": "한교동 응원선물 산리오캐릭터즈 한교동 바디필로우 퍼니",
+                "brand": "캐릭터침구",
+                "price": "30,000원"
               }
             ]
           }
@@ -2602,10 +2602,10 @@
             "ip_name": "리락쿠마",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 28.5,
+            "curr_score": 26.3,
             "prev_score": 33.8,
-            "score_delta": -5.3,
-            "growth_rate": "-15.8%",
+            "score_delta": -7.5,
+            "growth_rate": "-22.2%",
             "count": 8,
             "prev_count": 10,
             "appearance_days": 6,
@@ -2616,7 +2616,7 @@
             "evidence_products": [
               {
                 "product_id": "13216407",
-                "best_rank": 18,
+                "best_rank": 19,
                 "appearance_days": 6,
                 "product_name": "알러지케어원단 리락쿠마 페이스꿀잠베개커버 4종옵션 택1 캐릭터 침구 베개커버 국내산 베개솜증정 세트 생일 집들이 자취 선물",
                 "brand": "캐릭터침구",
@@ -2644,14 +2644,14 @@
             "ip_name": "짱구",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 8.5,
-            "prev_score": 12.3,
-            "score_delta": -3.8,
-            "growth_rate": "-31.1%",
-            "count": 3,
-            "prev_count": 6,
-            "appearance_days": 3,
-            "prev_appearance_days": 6,
+            "curr_score": 9.7,
+            "prev_score": 11.3,
+            "score_delta": -1.7,
+            "growth_rate": "-14.7%",
+            "count": 4,
+            "prev_count": 5,
+            "appearance_days": 4,
+            "prev_appearance_days": 5,
             "unique_products_count": 1,
             "top10_count": 0,
             "evidence_period": "current",
@@ -2659,7 +2659,7 @@
               {
                 "product_id": "11942947",
                 "best_rank": 31,
-                "appearance_days": 3,
+                "appearance_days": 4,
                 "product_name": "감기걸린 친구 선물 맹구 콧물 휴지 케이스 물 티슈 케이스 커버 (두루마리/물티슈 겸용)",
                 "brand": "짱구(생활)",
                 "price": "19,900원"
@@ -2670,13 +2670,13 @@
             "ip_name": "몬치치",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 0.7,
+            "curr_score": 3.3,
             "prev_score": 4.2,
-            "score_delta": -3.5,
-            "growth_rate": "-84.0%",
-            "count": 1,
+            "score_delta": -0.8,
+            "growth_rate": "-20.0%",
+            "count": 2,
             "prev_count": 2,
-            "appearance_days": 1,
+            "appearance_days": 2,
             "prev_appearance_days": 2,
             "unique_products_count": 1,
             "top10_count": 0,
@@ -2684,8 +2684,8 @@
             "evidence_products": [
               {
                 "product_id": "14547005",
-                "best_rank": 47,
-                "appearance_days": 1,
+                "best_rank": 35,
+                "appearance_days": 2,
                 "product_name": "생일/집들이 선물 몬치치 순면 사각바디필로우 2종 중 택1 숙면 꿀잠 쿠션",
                 "brand": "캐릭터침구",
                 "price": "25,000원"
@@ -2696,13 +2696,13 @@
             "ip_name": "산리오(폼폼푸린)",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 2.2,
+            "curr_score": 3.0,
             "prev_score": 3.7,
-            "score_delta": -1.5,
-            "growth_rate": "-40.9%",
-            "count": 2,
+            "score_delta": -0.7,
+            "growth_rate": "-18.2%",
+            "count": 3,
             "prev_count": 1,
-            "appearance_days": 2,
+            "appearance_days": 3,
             "prev_appearance_days": 1,
             "unique_products_count": 1,
             "top10_count": 0,
@@ -2711,8 +2711,8 @@
               {
                 "product_id": "13869667",
                 "best_rank": 39,
-                "appearance_days": 2,
-                "product_name": "생입/집들이선물 산리오 폼폼푸린 러그 2종 중 택1 + 크리스마스 카드 1장 증정",
+                "appearance_days": 3,
+                "product_name": "생입/집들이선물 산리오 폼폼푸린 러그 2종 중 택1",
                 "brand": "캐릭터침구",
                 "price": "18,000원"
               }
@@ -2731,13 +2731,13 @@
         },
         {
           "ip_name": "가나디",
-          "count": 13,
-          "share": "4.3%"
+          "count": 12,
+          "share": "4.0%"
         },
         {
           "ip_name": "리락쿠마",
-          "count": 7,
-          "share": "2.3%"
+          "count": 6,
+          "share": "2.0%"
         },
         {
           "ip_name": "산리오(기타/통합)",
@@ -2751,13 +2751,13 @@
         },
         {
           "ip_name": "카카오프렌즈(춘식이)",
-          "count": 4,
-          "share": "1.3%"
+          "count": 5,
+          "share": "1.7%"
         },
         {
           "ip_name": "카카오프렌즈(기타/통합)",
-          "count": 3,
-          "share": "1.0%"
+          "count": 4,
+          "share": "1.3%"
         },
         {
           "ip_name": "먼작귀/치이카와",
@@ -2811,10 +2811,10 @@
         "comparison": {
           "status": "available",
           "period_days": 7,
-          "current_start_date": "20261217",
-          "current_end_date": "20261223",
-          "start_date": "20261210",
-          "end_date": "20261216",
+          "current_start_date": "20261218",
+          "current_end_date": "20261224",
+          "start_date": "20261211",
+          "end_date": "20261217",
           "current_observed_days": 6,
           "observed_days": 6,
           "minimum_observed_days": 4,
@@ -2832,17 +2832,17 @@
           "growth_threshold_percent": 10,
           "score_method": "카테고리별 공통 수집 범위 N에서 (N+1-순위)를 합산하고 해당 카테고리 수집일 수로 나눈 뒤 합계",
           "score_unit": "수집일당 평균 순위 가중 점수",
-          "note": "최근 7일 (20261217~20261223, 수집 6일) / 직전 7일 (20261210~20261216, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
+          "note": "최근 7일 (20261218~20261224, 수집 6일) / 직전 7일 (20261211~20261217, 수집 6일). 카테고리별 공통 수집 범위·수집일당 평균으로 비교 · ±10% 기준 · 매출 성장률 아님."
         },
         "rising_ips": [
           {
             "ip_name": "스누피/피너츠",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 20.7,
-            "prev_score": 9.7,
-            "score_delta": 11.0,
-            "growth_rate": "+113.8%",
+            "curr_score": 22.0,
+            "prev_score": 9.3,
+            "score_delta": 12.7,
+            "growth_rate": "+135.7%",
             "count": 6,
             "prev_count": 6,
             "appearance_days": 6,
@@ -2865,10 +2865,10 @@
             "ip_name": "산리오(헬로키티)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 71.0,
-            "prev_score": 60.5,
-            "score_delta": 10.5,
-            "growth_rate": "+17.4%",
+            "curr_score": 69.8,
+            "prev_score": 60.3,
+            "score_delta": 9.5,
+            "growth_rate": "+15.7%",
             "count": 15,
             "prev_count": 11,
             "appearance_days": 6,
@@ -2907,10 +2907,10 @@
             "ip_name": "산리오(기타/통합)",
             "momentum_type": "RISING",
             "momentum_badge": "상승",
-            "curr_score": 17.8,
+            "curr_score": 16.8,
             "prev_score": 10.8,
-            "score_delta": 7.0,
-            "growth_rate": "+64.6%",
+            "score_delta": 6.0,
+            "growth_rate": "+55.4%",
             "count": 6,
             "prev_count": 5,
             "appearance_days": 6,
@@ -2933,58 +2933,16 @@
         "new_entry_ips": [],
         "stable_ips": [
           {
-            "ip_name": "가나디",
-            "momentum_type": "STABLE",
-            "momentum_badge": "안정적 강세",
-            "curr_score": 48.2,
-            "prev_score": 53.5,
-            "score_delta": -5.3,
-            "growth_rate": "-10.0%",
-            "count": 13,
-            "prev_count": 12,
-            "appearance_days": 6,
-            "prev_appearance_days": 6,
-            "unique_products_count": 3,
-            "top10_count": 0,
-            "evidence_period": "current",
-            "evidence_products": [
-              {
-                "product_id": "12821252",
-                "best_rank": 12,
-                "appearance_days": 6,
-                "product_name": "가나디 핸들 플레이트 2P 세트 (먹방필수템/커플세트/손잡이앞접시/생일/이사선물)",
-                "brand": "캐릭터주방",
-                "price": "16,800원"
-              },
-              {
-                "product_id": "14756037",
-                "best_rank": 32,
-                "appearance_days": 3,
-                "product_name": "가나디 입체 머그 2종 택1_가나디/고냐니 (400ml/자취/생일/홈카페/집들이/귀여운선물)",
-                "brand": "캐릭터주방",
-                "price": "14,800원"
-              },
-              {
-                "product_id": "12821204",
-                "best_rank": 40,
-                "appearance_days": 4,
-                "product_name": "가나디 1인 면기 세트 (세라믹면기+스푼레스트+우드젓가락)",
-                "brand": "캐릭터주방",
-                "price": "21,800원"
-              }
-            ]
-          },
-          {
             "ip_name": "카카오프렌즈(춘식이)",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 21.2,
+            "curr_score": 22.3,
             "prev_score": 21.3,
-            "score_delta": -0.2,
-            "growth_rate": "-0.8%",
-            "count": 4,
+            "score_delta": 1.0,
+            "growth_rate": "+4.7%",
+            "count": 5,
             "prev_count": 3,
-            "appearance_days": 3,
+            "appearance_days": 4,
             "prev_appearance_days": 3,
             "unique_products_count": 2,
             "top10_count": 2,
@@ -2993,7 +2951,7 @@
               {
                 "product_id": "14775958",
                 "best_rank": 1,
-                "appearance_days": 3,
+                "appearance_days": 4,
                 "product_name": "[단독] \"무자기와 춘식이의 특별한 만남\" 무자기X카카오프렌즈 춘식이 김그릇&종지 세트_춘식이",
                 "brand": "프렌즈리빙",
                 "price": "29,900원"
@@ -3012,13 +2970,13 @@
             "ip_name": "카카오프렌즈(기타/통합)",
             "momentum_type": "STABLE",
             "momentum_badge": "안정적 강세",
-            "curr_score": 20.8,
+            "curr_score": 22.0,
             "prev_score": 21.3,
-            "score_delta": -0.5,
-            "growth_rate": "-2.3%",
-            "count": 3,
+            "score_delta": 0.7,
+            "growth_rate": "+3.1%",
+            "count": 4,
             "prev_count": 3,
-            "appearance_days": 3,
+            "appearance_days": 4,
             "prev_appearance_days": 3,
             "unique_products_count": 1,
             "top10_count": 2,
@@ -3027,7 +2985,7 @@
               {
                 "product_id": "14775958",
                 "best_rank": 1,
-                "appearance_days": 3,
+                "appearance_days": 4,
                 "product_name": "[단독] \"무자기와 춘식이의 특별한 만남\" 무자기X카카오프렌즈 춘식이 김그릇&종지 세트_춘식이",
                 "brand": "프렌즈리빙",
                 "price": "29,900원"
@@ -3040,10 +2998,10 @@
             "ip_name": "먼작귀/치이카와",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 0.7,
-            "prev_score": 19.2,
-            "score_delta": -18.5,
-            "growth_rate": "-96.5%",
+            "curr_score": 0.2,
+            "prev_score": 15.7,
+            "score_delta": -15.5,
+            "growth_rate": "-98.9%",
             "count": 1,
             "prev_count": 8,
             "appearance_days": 1,
@@ -3054,7 +3012,7 @@
             "evidence_products": [
               {
                 "product_id": "11521316",
-                "best_rank": 47,
+                "best_rank": 50,
                 "appearance_days": 1,
                 "product_name": "귀여운 집들이 선물 [먼작귀] 치이카와 시리얼볼 요거트볼 & 스푼 세트 (치이카와, 우사기, 하치와레)",
                 "brand": "먼작귀(팬시)",
@@ -3066,33 +3024,67 @@
             "ip_name": "리락쿠마",
             "momentum_type": "FALLING",
             "momentum_badge": "하락",
-            "curr_score": 48.3,
-            "prev_score": 53.8,
-            "score_delta": -5.5,
-            "growth_rate": "-10.2%",
-            "count": 7,
-            "prev_count": 8,
+            "curr_score": 46.5,
+            "prev_score": 55.8,
+            "score_delta": -9.3,
+            "growth_rate": "-16.7%",
+            "count": 6,
+            "prev_count": 9,
             "appearance_days": 6,
             "prev_appearance_days": 6,
-            "unique_products_count": 2,
+            "unique_products_count": 1,
             "top10_count": 6,
             "evidence_period": "current",
             "evidence_products": [
               {
                 "product_id": "13772143",
-                "best_rank": 1,
+                "best_rank": 3,
                 "appearance_days": 6,
                 "product_name": "'NEW'[단독] 리락쿠마 페이스 머그 텀블러 360ml 보온 보냉 캐릭터 생일 응원 학생 직장인 따뜻한 겨울 연말 크리스마스",
                 "brand": "캐릭터주방",
                 "price": "22,000원"
+              }
+            ]
+          },
+          {
+            "ip_name": "가나디",
+            "momentum_type": "FALLING",
+            "momentum_badge": "하락",
+            "curr_score": 43.8,
+            "prev_score": 53.0,
+            "score_delta": -9.2,
+            "growth_rate": "-17.3%",
+            "count": 12,
+            "prev_count": 12,
+            "appearance_days": 6,
+            "prev_appearance_days": 6,
+            "unique_products_count": 3,
+            "top10_count": 0,
+            "evidence_period": "current",
+            "evidence_products": [
+              {
+                "product_id": "12821252",
+                "best_rank": 13,
+                "appearance_days": 6,
+                "product_name": "가나디 핸들 플레이트 2P 세트 (먹방필수템/커플세트/손잡이앞접시/생일/이사선물)",
+                "brand": "캐릭터주방",
+                "price": "16,800원"
               },
               {
-                "product_id": "14382794",
-                "best_rank": 43,
-                "appearance_days": 1,
-                "product_name": "[단독/선런칭] NEW 리락쿠마 대용량 텀블러 600ml 2종 택1 손잡이 빨대 보온 보냉 사무실 따뜻한 크리스마스 연말 선물",
+                "product_id": "14756037",
+                "best_rank": 39,
+                "appearance_days": 2,
+                "product_name": "가나디 입체 머그 2종 택1_가나디/고냐니 (400ml/자취/생일/홈카페/집들이/귀여운선물)",
                 "brand": "캐릭터주방",
-                "price": "19,900원"
+                "price": "14,800원"
+              },
+              {
+                "product_id": "12821204",
+                "best_rank": 40,
+                "appearance_days": 4,
+                "product_name": "가나디 1인 면기 세트 (세라믹면기+스푼레스트+우드젓가락)",
+                "brand": "캐릭터주방",
+                "price": "21,800원"
               }
             ]
           }
